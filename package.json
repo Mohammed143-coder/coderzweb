@@ -8,8 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "lint:fix": "next lint --fix",
-    "postinstall": "npx update-browserslist-db@latest",
-    "postbuild": "next-sitemap"
+    "postinstall": "npx update-browserslist-db@latest"
   },
   "dependencies": {
     "@langchain/core": "^0.3.78",

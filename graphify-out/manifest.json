@@ -1,406 +1,650 @@
 {
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/tailwind.config.js": {
+  "tailwind.config.js": {
     "mtime": 1777462553.893606,
-    "hash": "99c2a0d768e1ac04cba4b6b04b7d7725"
+    "seen": 1796627123.6508129,
+    "ast_hash": "99c2a0d768e1ac04cba4b6b04b7d7725",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/next.config.js": {
+  "next.config.js": {
     "mtime": 1774464067.6901226,
-    "hash": "7967e91488ff0cb05c64c10568e6aa2d"
+    "seen": 1796627123.65081,
+    "ast_hash": "7967e91488ff0cb05c64c10568e6aa2d",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/types/brand.ts": {
+  "types/brand.ts": {
     "mtime": 1758528376.0,
-    "hash": "5afddb600d1599e700bf573fde2aaefa"
+    "seen": 1796627123.650816,
+    "ast_hash": "5afddb600d1599e700bf573fde2aaefa",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/types/portfolio.ts": {
+  "types/portfolio.ts": {
     "mtime": 1774464971.8601582,
-    "hash": "06fa07d90d3fcc67ee5ad3b4a04be629"
+    "seen": 1796627123.650819,
+    "ast_hash": "06fa07d90d3fcc67ee5ad3b4a04be629",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/types/blog.ts": {
+  "types/blog.ts": {
     "mtime": 1758528376.0,
-    "hash": "d29094b391306ddfdcafc43cec5d9ce1"
+    "seen": 1796627123.650815,
+    "ast_hash": "d29094b391306ddfdcafc43cec5d9ce1",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/types/testimonial.ts": {
+  "types/testimonial.ts": {
     "mtime": 1759392280.576076,
-    "hash": "bc8a12ec1de2a47d37fbd8cfced7fee5"
+    "seen": 1796627123.65082,
+    "ast_hash": "bc8a12ec1de2a47d37fbd8cfced7fee5",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/types/menu.ts": {
+  "types/menu.ts": {
     "mtime": 1758528376.0,
-    "hash": "415543751166fb738428b7aebd95c478"
+    "seen": 1796627123.650819,
+    "ast_hash": "415543751166fb738428b7aebd95c478",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/types/feature.ts": {
+  "types/feature.ts": {
     "mtime": 1758528376.0,
-    "hash": "f66d9864f3cf7fe2669a170d0d1263e2"
+    "seen": 1796627123.650818,
+    "ast_hash": "f66d9864f3cf7fe2669a170d0d1263e2",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/types/declarations.d.ts": {
+  "types/declarations.d.ts": {
     "mtime": 1793518448.6814568,
-    "hash": "ce7ed93035ddb1f9462f064400421a36"
+    "seen": 1796627123.650817,
+    "ast_hash": "ce7ed93035ddb1f9462f064400421a36",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/app/layout.tsx": {
-    "mtime": 1793518699.6149423,
-    "hash": "5d293b99010d9a73041b929acf102f8b"
+  "app/layout.tsx": {
+    "mtime": 1796629732.677491,
+    "seen": 1796629779.86934,
+    "ast_hash": "d458a2c9574af5f3c497678dfe6ff9d4",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/app/page.tsx": {
-    "mtime": 1793514412.4681218,
-    "hash": "527d08c72b1a71b5a48ef76a9b971025"
+  "app/page.tsx": {
+    "mtime": 1796630266.0830958,
+    "seen": 1796630273.70434,
+    "ast_hash": "9bfa8651781422e7f7b38ad80f1c3068",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/app/not-found.tsx": {
-    "mtime": 1786542031.5307553,
-    "hash": "ee3a36c50eae308716c3b08708636525"
+  "app/not-found.tsx": {
+    "mtime": 1796629732.703647,
+    "seen": 1796629779.8693419,
+    "ast_hash": "f1adbc51de3c67deb052a0ac7046546a",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/app/providers.tsx": {
+  "app/providers.tsx": {
     "mtime": 1758528376.0,
-    "hash": "f0aea068b42a99cc247dfd58aecd94f6"
+    "seen": 1796627123.65077,
+    "ast_hash": "f0aea068b42a99cc247dfd58aecd94f6",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/app/contact/page.tsx": {
-    "mtime": 1793532962.3116708,
-    "hash": "c3a02bdb2a4fd0e8841c302d8897088e"
+  "app/contact/page.tsx": {
+    "mtime": 1796629732.691393,
+    "seen": 1796629779.869337,
+    "ast_hash": "7d03ab050fd9078d8135e5d8859644ac",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/app/api/chat/route.js": {
+  "app/api/chat/route.js": {
     "mtime": 1786542031.422146,
-    "hash": "52e835581f28a42933a6b335d447e844"
+    "seen": 1796627123.65076,
+    "ast_hash": "52e835581f28a42933a6b335d447e844",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/app/error/page.tsx": {
-    "mtime": 1786542031.5564983,
-    "hash": "e9f47c695f3272b645fb68faec2430c5"
+  "app/error/page.tsx": {
+    "mtime": 1796629732.6969814,
+    "seen": 1796629779.869339,
+    "ast_hash": "a35e36d93e27819f4120333b225dc74e",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/LogoLoop.tsx": {
+  "components/LogoLoop.tsx": {
     "mtime": 1763919767.7930188,
-    "hash": "e044558c1d95f0d178d8b8edb764c3b0"
+    "seen": 1796627123.650796,
+    "ast_hash": "e044558c1d95f0d178d8b8edb764c3b0",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/TechLogos.tsx": {
+  "components/TechLogos.tsx": {
     "mtime": 1777466523.5011003,
-    "hash": "7f64864bc8a0aa9de64e44d8dee5a934"
+    "seen": 1796627123.650804,
+    "ast_hash": "7f64864bc8a0aa9de64e44d8dee5a934",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/LiquidEther.tsx": {
+  "components/LiquidEther.tsx": {
     "mtime": 1760172309.0785363,
-    "hash": "eb08ab048eb48133bab6223494211b6b"
+    "seen": 1796627123.650795,
+    "ast_hash": "eb08ab048eb48133bab6223494211b6b",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/ClientLayout.tsx": {
+  "components/ClientLayout.tsx": {
     "mtime": 1771317104.423249,
-    "hash": "4e1f99eb1c50c94764ec51de9bb16f83"
+    "seen": 1796627123.6507788,
+    "ast_hash": "4e1f99eb1c50c94764ec51de9bb16f83",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/FaqSchema/index.tsx": {
-    "mtime": 1793519154.2746801,
-    "hash": "819f450c44ef7744a06f7f0e5018be3e"
+  "components/FaqSchema/index.tsx": {
+    "mtime": 1796629712.6356702,
+    "seen": 1796629779.869364,
+    "ast_hash": "def9522c02ff8f9cd73f57125c257314",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Footer/index.tsx": {
+  "components/Footer/index.tsx": {
     "mtime": 1793528210.566738,
-    "hash": "cce7d04176c48e06041dfbc7b72f8563"
+    "seen": 1796627123.650789,
+    "ast_hash": "cce7d04176c48e06041dfbc7b72f8563",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/StructuredData/index.tsx": {
-    "mtime": 1786542031.5070612,
-    "hash": "35926ff0d73772ca4013bd3abdef3e2e"
+  "components/StructuredData/index.tsx": {
+    "mtime": 1796629712.629266,
+    "seen": 1796629779.869382,
+    "ast_hash": "8967cbebf6532ae9cb0acf9feaac4ba7",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Video/index.tsx": {
+  "components/Video/index.tsx": {
     "mtime": 1777466811.7230291,
-    "hash": "0c681f8c3f407a0e86075cee3dc87610"
+    "seen": 1796627123.6508071,
+    "ast_hash": "0c681f8c3f407a0e86075cee3dc87610",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Contact/index.tsx": {
+  "components/Contact/index.tsx": {
     "mtime": 1777465571.9706447,
-    "hash": "9c328f009ad2c21e81ec720eb58a8355"
+    "seen": 1796627123.650785,
+    "ast_hash": "9c328f009ad2c21e81ec720eb58a8355",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Contact/NewsLatterBox.tsx": {
+  "components/Contact/NewsLatterBox.tsx": {
     "mtime": 1771330649.707425,
-    "hash": "e7b49cfa6cc74cc7cecfe4167b3089ff"
+    "seen": 1796627123.650784,
+    "ast_hash": "e7b49cfa6cc74cc7cecfe4167b3089ff",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Testimonials/index.tsx": {
+  "components/Testimonials/index.tsx": {
     "mtime": 1790508391.4475725,
-    "hash": "c86783074115ba6586a10eddbfff0e8d"
+    "seen": 1796627123.650806,
+    "ast_hash": "c86783074115ba6586a10eddbfff0e8d",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Testimonials/SingleTestimonial.tsx": {
+  "components/Testimonials/SingleTestimonial.tsx": {
     "mtime": 1777467422.5327022,
-    "hash": "ce4268dce7077422fa6b64f6ae518a22"
+    "seen": 1796627123.650805,
+    "ast_hash": "ce4268dce7077422fa6b64f6ae518a22",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/ScrollToTop/index.tsx": {
+  "components/ScrollToTop/index.tsx": {
     "mtime": 1758528376.0,
-    "hash": "f9b3e8a07edbe234430b80360bbfe634"
+    "seen": 1796627123.650802,
+    "ast_hash": "f9b3e8a07edbe234430b80360bbfe634",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/ChatBot/index.jsx": {
+  "components/ChatBot/index.jsx": {
     "mtime": 1773818712.3421738,
-    "hash": "0c1b259e4644dce3205ebaf3f21ce2d0"
+    "seen": 1796627123.650778,
+    "ast_hash": "0c1b259e4644dce3205ebaf3f21ce2d0",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Features/index.tsx": {
+  "components/Features/index.tsx": {
     "mtime": 1791040562.753892,
-    "hash": "a2c49b9fcec7686d68e61030863c293e"
+    "seen": 1796627123.650789,
+    "ast_hash": "a2c49b9fcec7686d68e61030863c293e",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Features/SingleFeature.tsx": {
+  "components/Features/SingleFeature.tsx": {
     "mtime": 1791041039.4278593,
-    "hash": "f6500861be4804617e579f4835d84a4d"
+    "seen": 1796627123.650787,
+    "ast_hash": "f6500861be4804617e579f4835d84a4d",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Features/featuresData.tsx": {
+  "components/Features/featuresData.tsx": {
     "mtime": 1791040884.617911,
-    "hash": "da559359e74cdd4ae6b204de5d7b14e6"
+    "seen": 1796627123.650788,
+    "ast_hash": "da559359e74cdd4ae6b204de5d7b14e6",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/About/AboutSectionOne.tsx": {
+  "components/About/AboutSectionOne.tsx": {
     "mtime": 1777469990.0690014,
-    "hash": "1a79c0d7c9fdeb70c11f65238694e7b1"
+    "seen": 1796627123.650771,
+    "ast_hash": "1a79c0d7c9fdeb70c11f65238694e7b1",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/About/AboutSectionTwo.tsx": {
+  "components/About/AboutSectionTwo.tsx": {
     "mtime": 1777990434.9338064,
-    "hash": "02e7ec2ef48c97a9374c62cd7f092395"
+    "seen": 1796627123.6507719,
+    "ast_hash": "02e7ec2ef48c97a9374c62cd7f092395",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Blog/index.tsx": {
+  "components/Blog/index.tsx": {
     "mtime": 1777465886.4718304,
-    "hash": "74b92b0de39c08aacb41df7f7582d89d"
+    "seen": 1796627123.650777,
+    "ast_hash": "74b92b0de39c08aacb41df7f7582d89d",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Blog/TagButton.tsx": {
+  "components/Blog/TagButton.tsx": {
     "mtime": 1759328744.6800277,
-    "hash": "b86aa32854766b4707a62a0edaaec28b"
+    "seen": 1796627123.650775,
+    "ast_hash": "b86aa32854766b4707a62a0edaaec28b",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Blog/SingleBlog.tsx": {
+  "components/Blog/SingleBlog.tsx": {
     "mtime": 1777465899.2432234,
-    "hash": "7dcae4ac5dc77a6fc303a4dd985cc5eb"
+    "seen": 1796627123.650774,
+    "ast_hash": "7dcae4ac5dc77a6fc303a4dd985cc5eb",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Blog/blogData.tsx": {
+  "components/Blog/blogData.tsx": {
     "mtime": 1788967197.2959132,
-    "hash": "1e35c957d55704f2d9d5a8dcdbca0ea2"
+    "seen": 1796627123.6507761,
+    "ast_hash": "1e35c957d55704f2d9d5a8dcdbca0ea2",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Common/ScrollUp.tsx": {
+  "components/Common/ScrollUp.tsx": {
     "mtime": 1758528376.0,
-    "hash": "57062b6292880122aab86819d68ae4f4"
+    "seen": 1796627123.650781,
+    "ast_hash": "57062b6292880122aab86819d68ae4f4",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Common/Breadcrumb.tsx": {
+  "components/Common/Breadcrumb.tsx": {
     "mtime": 1759388921.1235116,
-    "hash": "f6f66ca8382a900da0bc46fd5dde5ad7"
+    "seen": 1796627123.65078,
+    "ast_hash": "f6f66ca8382a900da0bc46fd5dde5ad7",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Common/ShinyText.tsx": {
+  "components/Common/ShinyText.tsx": {
     "mtime": 1759401105.3506095,
-    "hash": "4771a124c0353451cb0aa8aa25e5fdd6"
+    "seen": 1796627123.650783,
+    "ast_hash": "4771a124c0353451cb0aa8aa25e5fdd6",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Common/ModernFAQ.jsx": {
+  "components/Common/ModernFAQ.jsx": {
     "mtime": 1793520058.5727704,
-    "hash": "2dafd4ae113245b104963248b385b0b9"
+    "seen": 1796627123.65078,
+    "ast_hash": "2dafd4ae113245b104963248b385b0b9",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Common/SectionTitle.tsx": {
+  "components/Common/SectionTitle.tsx": {
     "mtime": 1771331779.1326547,
-    "hash": "cdd9754e83ef2d9359b259e27f78a99d"
+    "seen": 1796627123.6507819,
+    "ast_hash": "cdd9754e83ef2d9359b259e27f78a99d",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Portfolio/index.tsx": {
+  "components/Portfolio/index.tsx": {
     "mtime": 1777465678.944894,
-    "hash": "9d4b72ad688ade534bc5288c0aad61f2"
+    "seen": 1796627123.650798,
+    "ast_hash": "9d4b72ad688ade534bc5288c0aad61f2",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Portfolio/SinglePortfolio.tsx": {
+  "components/Portfolio/SinglePortfolio.tsx": {
     "mtime": 1777464620.8982558,
-    "hash": "e760ad50713a1b93be21fbef82043a42"
+    "seen": 1796627123.6507971,
+    "ast_hash": "e760ad50713a1b93be21fbef82043a42",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Portfolio/portfolioData.tsx": {
+  "components/Portfolio/portfolioData.tsx": {
     "mtime": 1791032987.6456263,
-    "hash": "4b8ecc99d0d40a01d1c3bdf63ed23ce1"
+    "seen": 1796627123.650799,
+    "ast_hash": "4b8ecc99d0d40a01d1c3bdf63ed23ce1",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/WhatsAppWidget/index.jsx": {
+  "components/WhatsAppWidget/index.jsx": {
     "mtime": 1793532070.4270325,
-    "hash": "b9333d0e29e0b3f5f5f0b1609c52321f"
+    "seen": 1796627123.650808,
+    "ast_hash": "b9333d0e29e0b3f5f5f0b1609c52321f",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Hero/index.tsx": {
+  "components/Hero/index.tsx": {
     "mtime": 1786542124.10537,
-    "hash": "2149667021a9b1184119ab5125441157"
+    "seen": 1796627123.650794,
+    "ast_hash": "2149667021a9b1184119ab5125441157",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Hero/TypeWriter.jsx": {
+  "components/Hero/TypeWriter.jsx": {
     "mtime": 1773820084.1968708,
-    "hash": "52383e314a0a49c96725a34be91b4e92"
+    "seen": 1796627123.650793,
+    "ast_hash": "52383e314a0a49c96725a34be91b4e92",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Pricing/index.tsx": {
-    "mtime": 1791032733.6240208,
-    "hash": "28f97a4ec7a4ec4f8ae19de49dd2f808"
+  "components/Pricing/index.tsx": {
+    "mtime": 1796628964.7525575,
+    "seen": 1796629195.969336,
+    "ast_hash": "099d0cd22281343db8c4ff7f5bf138b0",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Pricing/PricingBox.tsx": {
-    "mtime": 1786540147.4957404,
-    "hash": "4c33cfacc76dfdf0739fcaa057864751"
+  "components/Pricing/PricingBox.tsx": {
+    "mtime": 1796629279.3858404,
+    "seen": 1796629779.869379,
+    "ast_hash": "903518e0667ca9e51705fc00c7e9279e",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Pricing/OfferList.tsx": {
+  "components/Pricing/OfferList.tsx": {
     "mtime": 1777465013.5804665,
-    "hash": "90b93517dcb84eed5e296dbc15fe0dee"
+    "seen": 1796627123.650799,
+    "ast_hash": "90b93517dcb84eed5e296dbc15fe0dee",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Header/index.tsx": {
+  "components/Header/index.tsx": {
     "mtime": 1788966615.5120206,
-    "hash": "327220e6cda8faaac93622e39ca49dd3"
+    "seen": 1796627123.650791,
+    "ast_hash": "327220e6cda8faaac93622e39ca49dd3",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Header/menuData.tsx": {
+  "components/Header/menuData.tsx": {
     "mtime": 1763195453.5037558,
-    "hash": "0d0dcfff3825bb4479de0cbf28b9097c"
+    "seen": 1796627123.650792,
+    "ast_hash": "0d0dcfff3825bb4479de0cbf28b9097c",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Header/ThemeToggler.tsx": {
+  "components/Header/ThemeToggler.tsx": {
     "mtime": 1759328744.6797795,
-    "hash": "ed7cb00b9365537b2d98e8528ef5ed57"
+    "seen": 1796627123.65079,
+    "ast_hash": "ed7cb00b9365537b2d98e8528ef5ed57",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/components/Analytics/gtag.tsx": {
+  "components/Analytics/gtag.tsx": {
     "mtime": 1786534411.7335732,
-    "hash": "2d9aca232f93a7bbdc7ba6b036b14d97"
+    "seen": 1796627123.650773,
+    "ast_hash": "2d9aca232f93a7bbdc7ba6b036b14d97",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/lib/useScrollReveal.ts": {
+  "lib/useScrollReveal.ts": {
     "mtime": 1771349441.34091,
-    "hash": "fc4a677786a10ef24dc6ec326a4af5ad"
+    "seen": 1796627123.650809,
+    "ast_hash": "fc4a677786a10ef24dc6ec326a4af5ad",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/lib/utils.ts": {
+  "lib/utils.ts": {
     "mtime": 1758528376.0,
-    "hash": "f90d811feb91c3f34fab09c9283223bf"
+    "seen": 1796627123.65081,
+    "ast_hash": "f90d811feb91c3f34fab09c9283223bf",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/llms.txt": {
-    "mtime": 1793532214.5768442,
-    "hash": "079c1a3565aa6949bdec5da9a46d30f4"
+  "public/llms.txt": {
+    "mtime": 1796629701.7623017,
+    "seen": 1796629779.869399,
+    "ast_hash": "55d962995ade0f3fc9c2a2589ecc41b2",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/robots.txt": {
-    "mtime": 1786539867.997686,
-    "hash": "efa741f61972822d06e76dbfd6d044f6"
-  },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/404.svg": {
+  "public/images/404.svg": {
     "mtime": 1758528376.0,
-    "hash": "6fce9923cf5db921c5c80a026b5f834e"
+    "seen": 1796627123.6508229,
+    "ast_hash": "6fce9923cf5db921c5c80a026b5f834e",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/video/shape.svg": {
+  "public/images/video/shape.svg": {
     "mtime": 1758528376.0,
-    "hash": "4681d693b31383861f87236f3003e571"
+    "seen": 1796627123.65086,
+    "ast_hash": "4681d693b31383861f87236f3003e571",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/video/cw-may-1-poster.webp": {
+  "public/images/video/cw-may-1-poster.webp": {
     "mtime": 1777460406.3254974,
-    "hash": "e4342dea989c6f255bf0ae658de0515a"
+    "seen": 1796627123.650859,
+    "ast_hash": "e4342dea989c6f255bf0ae658de0515a",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/testimonials/auth-02.png": {
+  "public/images/testimonials/auth-02.png": {
     "mtime": 1758528376.0,
-    "hash": "8888f1eca8a077a9cf33d368d016a3ab"
+    "seen": 1796627123.6508539,
+    "ast_hash": "8888f1eca8a077a9cf33d368d016a3ab",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/testimonials/auth-03.png": {
+  "public/images/testimonials/auth-03.png": {
     "mtime": 1758528376.0,
-    "hash": "571b9c9971abdf0e05334df7c30dbb07"
+    "seen": 1796627123.6508548,
+    "ast_hash": "571b9c9971abdf0e05334df7c30dbb07",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/testimonials/auth-01.png": {
+  "public/images/testimonials/auth-01.png": {
     "mtime": 1758528376.0,
-    "hash": "6c3822c32d70744caccc538b65acb66e"
+    "seen": 1796627123.6508532,
+    "ast_hash": "6c3822c32d70744caccc538b65acb66e",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/testimonials/author-01.png": {
+  "public/images/testimonials/author-01.png": {
     "mtime": 1758528376.0,
-    "hash": "6c3822c32d70744caccc538b65acb66e"
+    "seen": 1796627123.650856,
+    "ast_hash": "6c3822c32d70744caccc538b65acb66e",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/testimonials/author-03.png": {
+  "public/images/testimonials/author-03.png": {
     "mtime": 1758528376.0,
-    "hash": "571b9c9971abdf0e05334df7c30dbb07"
+    "seen": 1796627123.650858,
+    "ast_hash": "571b9c9971abdf0e05334df7c30dbb07",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/testimonials/author-02.png": {
+  "public/images/testimonials/author-02.png": {
     "mtime": 1758528376.0,
-    "hash": "8888f1eca8a077a9cf33d368d016a3ab"
+    "seen": 1796627123.650857,
+    "ast_hash": "8888f1eca8a077a9cf33d368d016a3ab",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/uideck-light.svg": {
+  "public/images/brands/uideck-light.svg": {
     "mtime": 1758528376.0,
-    "hash": "49568988dd7a7a523b73237e20eaa27c"
+    "seen": 1796627123.650847,
+    "ast_hash": "49568988dd7a7a523b73237e20eaa27c",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/plainadmin.svg": {
+  "public/images/brands/plainadmin.svg": {
     "mtime": 1758528376.0,
-    "hash": "030c086faaf6d9d240991345d3a5cc5c"
+    "seen": 1796627123.6508439,
+    "ast_hash": "030c086faaf6d9d240991345d3a5cc5c",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/tailadmin.svg": {
+  "public/images/brands/tailadmin.svg": {
     "mtime": 1758528376.0,
-    "hash": "1afb368fdf162e36d52100ce73724b61"
+    "seen": 1796627123.6508439,
+    "ast_hash": "1afb368fdf162e36d52100ce73724b61",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/ayroui.svg": {
+  "public/images/brands/ayroui.svg": {
     "mtime": 1758528376.0,
-    "hash": "546014a3a2df29e50b9e97b7c3da51cd"
+    "seen": 1796627123.650838,
+    "ast_hash": "546014a3a2df29e50b9e97b7c3da51cd",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/lineicons.svg": {
+  "public/images/brands/lineicons.svg": {
     "mtime": 1758528376.0,
-    "hash": "4c53eb4ad372955016fb61e1490715b5"
+    "seen": 1796627123.6508422,
+    "ast_hash": "4c53eb4ad372955016fb61e1490715b5",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/tailgrids.svg": {
+  "public/images/brands/tailgrids.svg": {
     "mtime": 1758528376.0,
-    "hash": "c63062cd6ebca42ce63fe46d60ad00ee"
+    "seen": 1796627123.650846,
+    "ast_hash": "c63062cd6ebca42ce63fe46d60ad00ee",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/ayroui-light.svg": {
+  "public/images/brands/ayroui-light.svg": {
     "mtime": 1758528376.0,
-    "hash": "c7d2a44f621c0d91621124bc20b19e5e"
+    "seen": 1796627123.650837,
+    "ast_hash": "c7d2a44f621c0d91621124bc20b19e5e",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/uideck.svg": {
+  "public/images/brands/uideck.svg": {
     "mtime": 1758528376.0,
-    "hash": "cc778e996ac214baa66ac132f0f091d8"
+    "seen": 1796627123.650848,
+    "ast_hash": "cc778e996ac214baa66ac132f0f091d8",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/lineicons-light.svg": {
+  "public/images/brands/lineicons-light.svg": {
     "mtime": 1758528376.0,
-    "hash": "0c153f08668b295ed7a3ede0d03007b2"
+    "seen": 1796627123.650841,
+    "ast_hash": "0c153f08668b295ed7a3ede0d03007b2",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/graygrids.svg": {
+  "public/images/brands/graygrids.svg": {
     "mtime": 1758528376.0,
-    "hash": "7becbdd8d6cc7f16d978b30213199970"
+    "seen": 1796627123.65084,
+    "ast_hash": "7becbdd8d6cc7f16d978b30213199970",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/ecommerce-html.svg": {
+  "public/images/brands/ecommerce-html.svg": {
     "mtime": 1758528376.0,
-    "hash": "a4146a35ac07544d5229a50e9c6c5b9b"
+    "seen": 1796627123.650839,
+    "ast_hash": "a4146a35ac07544d5229a50e9c6c5b9b",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/plainadmin-light.svg": {
+  "public/images/brands/plainadmin-light.svg": {
     "mtime": 1758528376.0,
-    "hash": "9b26c06788cd13ca5c88174268c45c2f"
+    "seen": 1796627123.650843,
+    "ast_hash": "9b26c06788cd13ca5c88174268c45c2f",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/brands/tailgrids-light.svg": {
+  "public/images/brands/tailgrids-light.svg": {
     "mtime": 1758528376.0,
-    "hash": "2d9dba228ae39962730e9c078f9f7a2b"
+    "seen": 1796627123.6508448,
+    "ast_hash": "2d9dba228ae39962730e9c078f9f7a2b",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/about/about-image-dark.svg": {
+  "public/images/about/about-image-dark.svg": {
     "mtime": 1758528376.0,
-    "hash": "fce2f26009f3987b7ace84e4eca4efc9"
+    "seen": 1796627123.650826,
+    "ast_hash": "fce2f26009f3987b7ace84e4eca4efc9",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/about/about-image.svg": {
+  "public/images/about/about-image.svg": {
     "mtime": 1758528376.0,
-    "hash": "829be77e8d3d378ac7bf11076c40567b"
+    "seen": 1796627123.650827,
+    "ast_hash": "829be77e8d3d378ac7bf11076c40567b",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/about/about-image-2-dark.svg": {
+  "public/images/about/about-image-2-dark.svg": {
     "mtime": 1758528376.0,
-    "hash": "b47252bdcd2b191c212d18cda9f20563"
+    "seen": 1796627123.6508238,
+    "ast_hash": "b47252bdcd2b191c212d18cda9f20563",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/about/coderzweb-about1.jpeg": {
+  "public/images/about/coderzweb-about1.jpeg": {
     "mtime": 1760016023.489196,
-    "hash": "fa576e8be7810d29c67e1f26493f1234"
+    "seen": 1796627123.6508281,
+    "ast_hash": "fa576e8be7810d29c67e1f26493f1234",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/about/about-image-2.svg": {
+  "public/images/about/about-image-2.svg": {
     "mtime": 1758528376.0,
-    "hash": "cc53d20d812ccda797df6624962d425f"
+    "seen": 1796627123.650825,
+    "ast_hash": "cc53d20d812ccda797df6624962d425f",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/coderzweb-blog3.webp": {
+  "public/images/blog/coderzweb-blog3.webp": {
     "mtime": 1759408936.658985,
-    "hash": "670cd054c0255956fdcbff0e5b252010"
+    "seen": 1796627123.650833,
+    "ast_hash": "670cd054c0255956fdcbff0e5b252010",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/blog-details-02.jpg": {
+  "public/images/blog/blog-details-02.jpg": {
     "mtime": 1771329918.2789738,
-    "hash": "cce6205fc4e061a752fc8adc7d7cef37"
+    "seen": 1796627123.6508312,
+    "ast_hash": "cce6205fc4e061a752fc8adc7d7cef37",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/post-01.jpg": {
+  "public/images/blog/post-01.jpg": {
     "mtime": 1758528376.0,
-    "hash": "eebc90d69021d4251c825ad88835af5e"
+    "seen": 1796627123.650835,
+    "ast_hash": "eebc90d69021d4251c825ad88835af5e",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/post-03.jpg": {
+  "public/images/blog/post-03.jpg": {
     "mtime": 1758528376.0,
-    "hash": "a56d665a8bbebd8a0b5440e8648f5d01"
+    "seen": 1796627123.650836,
+    "ast_hash": "a56d665a8bbebd8a0b5440e8648f5d01",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/blog-details-01.jpg": {
+  "public/images/blog/blog-details-01.jpg": {
     "mtime": 1771329918.2516298,
-    "hash": "da63c2a7fe244fe2226671dc480247f0"
+    "seen": 1796627123.65083,
+    "ast_hash": "da63c2a7fe244fe2226671dc480247f0",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/post-02.jpg": {
+  "public/images/blog/post-02.jpg": {
     "mtime": 1758528376.0,
-    "hash": "31db4b37a77062914d1b48d59368636f"
+    "seen": 1796627123.650835,
+    "ast_hash": "31db4b37a77062914d1b48d59368636f",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/coderzweb-blog2.webp": {
+  "public/images/blog/coderzweb-blog2.webp": {
     "mtime": 1759407884.8870535,
-    "hash": "3d51ec427dc246af844c517315011319"
+    "seen": 1796627123.650832,
+    "ast_hash": "3d51ec427dc246af844c517315011319",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/coderzweb-blog1.webp": {
+  "public/images/blog/coderzweb-blog1.webp": {
     "mtime": 1759407407.2644737,
-    "hash": "4f3191d9cf9bcdd7ec952907bf55b052"
+    "seen": 1796627123.6508312,
+    "ast_hash": "4f3191d9cf9bcdd7ec952907bf55b052",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/blog/author-03.png": {
+  "public/images/blog/author-03.png": {
     "mtime": 1758528376.0,
-    "hash": "b62ec8eaa435cd9bd365c294eba6575d"
+    "seen": 1796627123.650829,
+    "ast_hash": "b62ec8eaa435cd9bd365c294eba6575d",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/logo/logo.svg": {
+  "public/images/logo/logo.svg": {
     "mtime": 1758528376.0,
-    "hash": "bfa8d6bfd3b3a984ffc8f740dc880144"
+    "seen": 1796627123.6508522,
+    "ast_hash": "bfa8d6bfd3b3a984ffc8f740dc880144",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/logo/logo-2.svg": {
+  "public/images/logo/logo-2.svg": {
     "mtime": 1758528376.0,
-    "hash": "fb1ae77587419cec2af5146a7dccacf4"
+    "seen": 1796627123.650851,
+    "ast_hash": "fb1ae77587419cec2af5146a7dccacf4",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/hero/shape-02.svg": {
+  "public/images/hero/shape-02.svg": {
     "mtime": 1758528376.0,
-    "hash": "1303f3b663609b660802d2f2e5882c83"
+    "seen": 1796627123.65085,
+    "ast_hash": "1303f3b663609b660802d2f2e5882c83",
+    "semantic_hash": ""
   },
-  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/coderzweb-startup/public/images/hero/shape-01.svg": {
+  "public/images/hero/shape-01.svg": {
     "mtime": 1758528376.0,
-    "hash": "e76b5cdae0dbcb8adeef4f6c1d7604be"
+    "seen": 1796627123.650849,
+    "ast_hash": "e76b5cdae0dbcb8adeef4f6c1d7604be",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1796629701.7581966,
+    "seen": 1796629779.86939,
+    "ast_hash": "65fdfbe7cd22a2d1ab455f886c8b11f6",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1793520320.6433113,
+    "seen": 1796627123.650814,
+    "ast_hash": "089c8e87a029e2332107044910cfa4c6",
+    "semantic_hash": ""
+  },
+  "app/manifest.ts": {
+    "mtime": 1796629694.1591039,
+    "seen": 1796629779.869341,
+    "ast_hash": "bf8d238e6497a3fcd813d0638831d684",
+    "semantic_hash": ""
+  },
+  "app/robots.ts": {
+    "mtime": 1796629694.1473317,
+    "seen": 1796629779.8693461,
+    "ast_hash": "da79dd9f3daa0a9333dc629c520658f1",
+    "semantic_hash": ""
+  },
+  "app/sitemap.ts": {
+    "mtime": 1796629694.1537924,
+    "seen": 1796629779.869347,
+    "ast_hash": "7a914d86430407637f7ae4041530c37f",
+    "semantic_hash": ""
+  },
+  "app/home/page.tsx": {
+    "mtime": 1796630266.077124,
+    "seen": 1796630273.7043352,
+    "ast_hash": "47ccdd4618e832135692b27a3b74fba1",
+    "semantic_hash": ""
+  },
+  "components/home/index.tsx": {
+    "mtime": 1796630266.0705163,
+    "seen": 1796630273.704385,
+    "ast_hash": "7cc2446d4af416c757f74452d5693172",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1773818319.5789108,
+    "seen": 1796627123.650861,
+    "ast_hash": "4e5ef82f12b1622f2964699b0accbb7e",
+    "semantic_hash": ""
   }
 }

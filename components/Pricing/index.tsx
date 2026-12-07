@@ -35,7 +35,7 @@ const Pricing = () => {
 
           {/* TAB NAVIGATION */}
           <div className="reveal flex flex-wrap justify-center gap-3">
-            {["website", "marketing", "whatsapp"].map((tab) => (
+            {["website", "marketing", "whatsapp", "seo"].map((tab) => (
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
@@ -48,6 +48,7 @@ const Pricing = () => {
                 {tab === "website" && "Web Architecture"}
                 {tab === "marketing" && "Digital Strategy"}
                 {tab === "whatsapp" && "Official WhatsApp API"}
+                {tab === "seo" && "SEO & AI Search"}
               </button>
             ))}
           </div>
@@ -61,7 +62,7 @@ const Pricing = () => {
               price={"13,999"}
               subtitle="The strategic starting point for emerging startups and lead-generation focused landing pages."
               serviceCategory="Web Architecture"
-              discountCode="CW/SW/10OFF"
+              discountCode="CW/SW/5%OFF"
             >
               <OfferList text="Landing Page Architecture" status="active" />
               <OfferList text="High-Performance UX/UI" status="active" />
@@ -80,7 +81,7 @@ const Pricing = () => {
               subtitle="The industry standard for high-growth brands requiring custom animations and AI integration."
               isFeatured
               serviceCategory="Web Architecture"
-              discountCode="CW/SW/10OFF"
+              discountCode="CW/SW/5%OFF"
             >
               <OfferList text="Everything from Essential" status="active" />
               <OfferList text="3-5 Page Architecture" status="active" />
@@ -115,7 +116,7 @@ const Pricing = () => {
               price={"33,999"}
               subtitle="Engineered for modern high-volume retail. Lightning-fast Shopify experiences for global brands."
               serviceCategory="Web Architecture"
-              discountCode="CW/E-Com/10OFF"
+              discountCode="CW/E-Com/5%OFF"
             >
               <OfferList text="Global Commerce Strategy" status="active" />
 
@@ -137,10 +138,10 @@ const Pricing = () => {
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-3 reveal-stagger">
             <PricingBox
               packageName="Starter"
-              price={"6,599"}
+              price={"5,599"}
               subtitle="Aggressive brand entry package for local businesses seeking immediate social authority."
               serviceCategory="Performance Marketing"
-              discountCode="CW/SMM/10OFF"
+              discountCode="CW/SMM/5%OFF"
             >
               <OfferList text="Strategic Scriptwriting" status="active" />
               <OfferList text="1 Professional video shoot + video editing with Animation" status="active" />
@@ -159,7 +160,7 @@ const Pricing = () => {
               subtitle="Full-spectrum Performance Marketing dominance for businesses serious about global expansion."
               isFeatured
               serviceCategory="Performance Marketing"
-              discountCode="CW/SMM/10OFF"
+              discountCode="CW/SMM/5%OFF"
             >
               <OfferList text="3 Elite Visual Posters" status="active" />
               <OfferList text="2 Professional video shoots" status="active" />
@@ -176,7 +177,7 @@ const Pricing = () => {
               subtitle="Scaling engine for brands ready to capture market share through high-frequency content."
 
               serviceCategory="Performance Marketing"
-              discountCode="CW/SMM/10OFF"
+              discountCode="CW/SMM/5%OFF"
             >
               <OfferList text="4 Elite Visual Posters" status="active" />
               <OfferList text="2 Professional Video shoot" status="active" />
@@ -197,7 +198,7 @@ const Pricing = () => {
               subtitle="Scaling engine for brands ready to capture market share through high-frequency content."
 
               serviceCategory="Performance Marketing"
-              discountCode="CW/SMM/10OFF"
+              discountCode="CW/SMM/5%OFF"
             >
               <OfferList text="Elite Visual Posters" status="active" />
               <OfferList text="Free Ad shoot scripting" status="active" />
@@ -271,6 +272,40 @@ const Pricing = () => {
 
               <OfferList text="12 Months Access" status="active" />
               
+            </PricingBox>
+          </div>
+        )}
+
+        {/* ================= SEO ================= */}
+        {activeTab === "seo" && (
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:max-w-4xl lg:mx-auto reveal-stagger">
+            <PricingBox
+              packageName="Local SEO & Maps Growth"
+              price={"4,999"}
+              subtitle="Google Business Profile and local search optimization engineered for Top 3 Google search visibility."
+              serviceCategory="SEO"
+              discountCode="CW/SEO/5%OFF"
+            >
+              <OfferList text="Google Business Profile (GBP) & Maps Top 3 Local Pack Optimization" status="active" />
+              <OfferList text="Local SEO & GEO Readiness for AI Search Recommendations" status="active" />
+              <OfferList text="Primary & Secondary Category Setup + Service Listings" status="active" />
+              <OfferList text="NAP (Name, Address, Phone) Citation Consistency" status="active" />
+              <OfferList text="Customer Review Growth Workflow" status="active" />
+            </PricingBox>
+
+            <PricingBox
+              packageName="Advanced Full-Stack SEO"
+              price={"6,999"}
+              subtitle="Complete SEO + AEO + GEO + SXO engine built for Google Search, featured snippets, and AI citations."
+              isFeatured
+              serviceCategory="SEO"
+              discountCode="CW/SEO/5%OFF"
+            >
+              <OfferList text="Everything from Local SEO & Maps Growth" status="active" />
+              <OfferList text="Full On-Page & Technical SEO (Metadata, Headings, Internal Links, Sitemap/Robots, Schema.org)" status="active" />
+              <OfferList text="AEO (Answer Engine Optimization): FAQ Schema & Featured Snippet Formatting" status="active" />
+              <OfferList text="GEO (Generative Engine Optimization): llms.txt, AI Crawler Readiness & Entity Signals" status="active" />
+              <OfferList text="SXO (Search Experience Optimization): Core Web Vitals, Speed & Conversion Flow" status="active" />
             </PricingBox>
           </div>
         )}

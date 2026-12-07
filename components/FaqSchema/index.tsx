@@ -1,5 +1,3 @@
-// components/FaqSchema.tsx
-
 const FaqSchema = () => {
   const schema = {
     "@context": "https://schema.org",
@@ -10,55 +8,63 @@ const FaqSchema = () => {
         name: "How much does it cost to build a website with CODERZWEB?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Website development packages start at ₹13,999 for our Essential business package, which includes responsive landing page architecture, SSL security, and core SEO. Our Advanced animation and AI-enabled tier is ₹23,999, and full-scale e-commerce stores start at ₹33,999.",
+          text: "Professional website development starts at ₹13,999 for our Essential business package, which includes responsive Next.js landing page architecture, SSL security, and core SEO. Our Advanced animation and AI-enabled tier is ₹23,999, while custom e-commerce stores with payment gateway integrations start at ₹33,999.",
         },
       },
       {
         "@type": "Question",
-        name: "Can CODERZWEB build custom web applications for startups and businesses in Bangalore?",
+        name: "In which locations does CODERZWEB provide web design and marketing services?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, CODERZWEB builds modern Next.js web applications, e-commerce systems, and AI automations for startups, D2C brands, and tech enterprises in Bangalore and the Electronic City corridor. Clients receive metro-grade engineering at up to 40% lower costs compared to central Bangalore agency rates.",
+          text: "Our physical office is located in Rajaji Nagar, Krishnagiri, and we provide on-site and remote web development across Krishnagiri, Hosur, Bangalore, Dharmapuri, Tirupattur, Bargur, Shoolagiri, and pan-India. We offer seamless collaboration with direct WhatsApp and phone support.",
         },
       },
       {
         "@type": "Question",
-        name: "Which web development company is best for manufacturing and industrial firms in Hosur?",
+        name: "Can CODERZWEB build custom web apps for startups and businesses in Bangalore and Hosur?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "CODERZWEB provides dedicated B2B web development for manufacturing, engineering, and granite enterprises across Hosur's SIPCOT industrial belts. We build product inquiry catalogs with direct WhatsApp integration to generate domestic and export B2B leads.",
+          text: "Yes. We specialize in engineering modern Next.js web applications, dynamic product catalogs for Hosur manufacturing/SIPCOT firms, and high-performance digital platforms for Bangalore startups and D2C brands—delivering metro-grade code at up to 30% lower costs than central metro agencies.",
         },
       },
       {
         "@type": "Question",
-        name: "In which locations does CODERZWEB provide services?",
+        name: "How long does it take to design, develop, and launch a business website?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Our physical office is located in Rajaji Nagar, Krishnagiri, and we provide on-site and remote web development across Krishnagiri, Hosur, Bangalore, Dharmapuri, Tirupattur, Bargur, Shoolagiri, and pan-India.",
+          text: "A standard 3 to 5-page business website takes 6 to 8 business days from initial wireframing to live deployment. Complex e-commerce platforms and custom web applications typically require 15 to 40 business days, including full payment gateway testing, mobile responsiveness, and Google search indexing.",
         },
       },
       {
         "@type": "Question",
-        name: "What web development and performance marketing services do you offer?",
+        name: "What e-commerce website development solutions do you provide?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "We deliver custom business websites, web applications, e-commerce storefronts, Meta and Google Ads campaigns, SEO optimization, brand identity design, and official WhatsApp Business API automations.",
+          text: "We build fast, secure e-commerce storefronts equipped with Razorpay, UPI, and credit card payment gateways, mobile-first product catalogs, automated inventory syncing, cart recovery features, and direct WhatsApp order notifications to maximize sales conversions.",
         },
       },
       {
         "@type": "Question",
-        name: "What is the ROI of professional website design for local businesses?",
+        name: "How does official WhatsApp Business API help grow my local business?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A professionally engineered, SEO-optimized website acts as a 24/7 lead capture engine. CODERZWEB clients typically achieve up to 3x higher lead volumes and 40% faster load speeds within 6 months of launching on Next.js architecture.",
+          text: "Our WhatsApp API solution enables businesses to send automated instant replies, broadcast updates to thousands of opted-in customers, recover abandoned inquiries, and connect web leads directly into your sales CRM—accelerating lead-to-customer conversion rates.",
         },
       },
       {
         "@type": "Question",
-        name: "Do your websites support mobile apps or PWA functionality?",
+        name: "Do your website packages include hosting, domain, and post-launch maintenance?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, we build Progressive Web Apps (PWAs) that install directly on iOS and Android devices, keeping your web and mobile customer touchpoints fully synchronized.",
+          text: "Yes! Our packages include free .IN domain registration for the 1st year, high-speed cloud hosting setup, SSL security certificates, and 3 to 4 months of free technical maintenance to keep your site updated, secure, and bug-free.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What is the expected ROI of investing in a professionally designed website?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "A fast, modern website acts as an automated 24/7 lead generation engine. CODERZWEB clients typically experience up to 2x more customer inquiries, 50% faster loading speeds, and significantly higher local search rankings on Google within 3 to 6 months of launch.",
         },
       },
     ],

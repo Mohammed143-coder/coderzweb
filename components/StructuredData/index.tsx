@@ -1,93 +1,109 @@
-"use client";
+const SITE_URL = "https://coderzweb.in";
 
-interface OrganizationSchemaProps {
-  organizationName?: string;
-  url?: string;
-  logo?: string;
-  description?: string;
-  telephone?: string;
-  email?: string;
-  address?: {
-    streetAddress: string;
-    addressLocality: string;
-    addressRegion: string;
-    postalCode: string;
-    addressCountry: string;
-  };
-  geo?: {
-    latitude: string;
-    longitude: string;
-  };
-  priceRange?: string;
-  openingHours?: string[];
-}
-
-const OrganizationSchema = ({
-  organizationName = "CoderzWeb",
-  url = "https://coderzweb.in",
-  logo = "https://coderzweb.in/images/logo/logo.svg",
-  description = "Professional web development and Performance Marketing agency in Krishnagiri, Tamil Nadu. We create responsive websites, web apps, e-commerce solutions, and provide SEO & performance marketing services.",
-  telephone = "+918072770837",
-  email = "coderzweb@gmail.com",
-  address = {
-    streetAddress: "Stadium 2nd gate, opposite building, 1st floor, Rajajinagar",
-    addressLocality: "Krishnagiri",
-    addressRegion: "Tamil Nadu",
-    postalCode: "635001",
-    addressCountry: "IN",
-  },
-  geo = {
-    latitude: "12.530348124398172",
-    longitude: "78.19866667537708",
-  },
-  priceRange = "₹₹",
-  openingHours = ["Mo-Fr 09:00-18:00", "Sa 10:00-14:00"],
-}: OrganizationSchemaProps) => {
+const OrganizationSchema = () => {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "WebDevelopmentCompany",
-    name: organizationName,
-    url: url,
-    logo: logo,
-    description: description,
-    telephone: telephone,
-    email: email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: address.streetAddress,
-      addressLocality: address.addressLocality,
-      addressRegion: address.addressRegion,
-      postalCode: address.postalCode,
-      addressCountry: address.addressCountry,
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: geo.latitude,
-      longitude: geo.longitude,
-    },
-    openingHoursSpecification: openingHours.map((hours) => ({
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: hours.split(" ")[0],
-      opens: hours.split(" ")[1].split("-")[0],
-      closes: hours.split(" ")[1].split("-")[1],
-    })),
-    priceRange: priceRange,
-    areaServed: {
-      "@type": "Country",
-      name: "India",
-    },
-    serviceType: [
-      "Web Development",
-      "E-commerce Development",
-      "SEO Services",
-      "Performance Marketing",
-      "WhatsApp Business API",
-      "Logo Design",
-    ],
-    sameAs: [
-      "https://facebook.com/coderzweb",
-      "https://www.instagram.com/coderzweb_official/",
-      "https://wa.me/917904463409",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: `${SITE_URL}/`,
+        name: "CODERZWEB",
+        description:
+          "Web development, e-commerce, SEO (Local SEO, AEO, GEO, SXO), performance marketing, and Official WhatsApp Business API agency in Krishnagiri & Hosur.",
+        inLanguage: "en-IN",
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+      },
+      {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        name: "CODERZWEB",
+        url: `${SITE_URL}/`,
+        logo: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/images/logo/logo.svg`,
+        },
+        email: "info@coderzweb.in",
+        telephone: "+918072770837",
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            telephone: "+918072770837",
+            contactType: "sales",
+            areaServed: "IN",
+            availableLanguage: ["English", "Tamil"],
+          },
+        ],
+        sameAs: [
+          "https://www.facebook.com/profile.php?id=61581874762273",
+          "https://www.instagram.com/coderzweb_official/",
+          "https://wa.me/918072770837",
+        ],
+      },
+      {
+        "@type": ["LocalBusiness", "ProfessionalService"],
+        "@id": `${SITE_URL}/#localbusiness`,
+        name: "CODERZWEB",
+        url: `${SITE_URL}/`,
+        image: `${SITE_URL}/images/blog/coderzweb-blog1.webp`,
+        description:
+          "Custom Next.js web development, e-commerce, SEO, performance marketing, and Official WhatsApp Business API agency in Krishnagiri, Tamil Nadu.",
+        telephone: "+918072770837",
+        email: "info@coderzweb.in",
+        priceRange: "₹₹",
+        parentOrganization: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+        address: {
+          "@type": "PostalAddress",
+          streetAddress:
+            "Stadium 2nd Gate Opposite, 2nd Cross Street, Rajaji Nagar",
+          addressLocality: "Krishnagiri",
+          addressRegion: "Tamil Nadu",
+          postalCode: "635001",
+          addressCountry: "IN",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 12.530348124398172,
+          longitude: 78.19866667537708,
+        },
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+            ],
+            opens: "09:00",
+            closes: "18:00",
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: ["Saturday"],
+            opens: "10:00",
+            closes: "14:00",
+          },
+        ],
+        areaServed: [
+          { "@type": "City", name: "Krishnagiri" },
+          { "@type": "City", name: "Hosur" },
+          { "@type": "City", name: "Bangalore" },
+          { "@type": "City", name: "Dharmapuri" },
+          { "@type": "City", name: "Tirupattur" },
+          { "@type": "Country", name: "India" },
+        ],
+        sameAs: [
+          "https://www.facebook.com/profile.php?id=61581874762273",
+          "https://www.instagram.com/coderzweb_official/",
+          "https://wa.me/918072770837",
+        ],
+      },
     ],
   };
 

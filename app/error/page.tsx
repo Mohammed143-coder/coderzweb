@@ -11,6 +11,10 @@ export const metadata: Metadata = {
   authors: [{ name: "CoderzWeb", url: "https://coderzweb.in" }],
   creator: "Mohammed Junaith",
   publisher: "CoderzWeb",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 const ErrorPage = () => {

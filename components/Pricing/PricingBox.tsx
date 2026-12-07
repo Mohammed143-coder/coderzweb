@@ -16,11 +16,23 @@ const PricingBox = (props: {
     subtitle,
     children,
     isFeatured,
-    discountCode = "CW/10OFF",
+    discountCode = "CW/5%OFF",
     serviceCategory = "Services",
   } = props;
 
-  const whatsappMessage = `Hi CoderzWeb Team! I would like to unlock a 10% discount on the *${serviceCategory} - ${packageName} Package* (₹${price}).\n\n Coupon Code: *${discountCode}*\n\nPlease share more details and help me get started! `;
+  const priceMatch = price.match(/^([\d,]+)(?:\s*\/\s*month)?(.*)$/i);
+  const basePrice = priceMatch ? `${priceMatch[1]}${priceMatch[2]}` : price;
+  const markup =
+    serviceCategory === "Official WhatsApp API"
+      ? 300
+      : serviceCategory === "SEO"
+        ? 2000
+        : 5000;
+  const actualPrice = priceMatch
+    ? `${(Number(priceMatch[1].replace(/,/g, "")) + markup).toLocaleString("en-IN")}${priceMatch[2]}`
+    : null;
+
+  const whatsappMessage = `Hi CoderzWeb Team! I would like to unlock a 5% discount on the *${serviceCategory} - ${packageName} Package* (₹${price}).\n\n Coupon Code: *${discountCode}*\n\nPlease share more details and help me get started! `;
 
   const whatsappUrl = `https://wa.me/918072770837?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -57,11 +69,26 @@ const PricingBox = (props: {
             )}
           </div>
           
-          <div className="flex items-baseline gap-1">
-            <span className="text-2xl font-black text-black dark:text-white">₹</span>
-            <span className="text-5xl font-black tracking-tighter text-black dark:text-white">
-              {price}
-            </span>
+          <div className="flex flex-col gap-1">
+            <div className="flex items-baseline gap-1">
+              <span className="text-xl font-bold text-black dark:text-white">₹</span>
+              <span className="text-3xl lg:text-5xl font-bold tracking-tighter text-black dark:text-white">
+                {basePrice}
+              </span>
+              {priceMatch && serviceCategory !== "Web Architecture" && (
+                <span className="ml-1 text-sm md:text-base font-semibold text-gray-500 dark:text-gray-400">
+                  / month
+                </span>
+              )}
+            </div>
+            {actualPrice && (
+              <div className="flex items-baseline gap-1 text-gray-400 dark:text-gray-500 line-through decoration-dashed decoration-2">
+                <span className="text-base font-bold">₹</span>
+                <span className="text-2xl md:text-3xl font-bold tracking-tighter">
+                  {actualPrice}
+                </span>
+              </div>
+            )}
           </div>
         </div>
 

@@ -4,15 +4,15 @@ import Contact from "@/components/Contact";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact CODERZWEB | Web Development & Marketing Agency Krishnagiri",
+  title: "Contact CODERZWEB | Web & Marketing Agency Krishnagiri",
   description:
-    "Get in touch with CODERZWEB. Visit our Rajaji Nagar, Krishnagiri office, call +91 80727 70837, or email info@coderzweb.in for a free web development & marketing quote.",
+    "Contact CODERZWEB in Rajaji Nagar, Krishnagiri. Call +91 80727 70837 or email info@coderzweb.in for custom websites, SEO, and performance marketing.",
 
   alternates: {
-    canonical: "/contact",
+    canonical: "/contact/",
   },
 
-  authors: [{ name: "CoderzWeb", url: "https://coderzweb.in" }],
+  authors: [{ name: "CODERZWEB", url: "https://coderzweb.in" }],
   creator: "Mohammed Junaith",
   publisher: "CODERZWEB",
 
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://coderzweb.in/contact",
+    url: "https://coderzweb.in/contact/",
     siteName: "CODERZWEB",
-    title: "Contact CODERZWEB | Web Development & Digital Marketing Agency",
+    title: "Contact CODERZWEB | Web & Marketing Agency Krishnagiri",
     description:
-      "Ready to build your next high-performance digital project? Reach out to our strategy team in Krishnagiri. Call or WhatsApp +91 80727 70837.",
+      "Contact CODERZWEB in Rajaji Nagar, Krishnagiri. Call or WhatsApp +91 80727 70837 for custom websites, SEO, and performance marketing.",
     images: [
       {
-        url: "/_next/image/?url=%2Fimages%2Fblog%2Fcoderzweb-blog3.webp&w=1200&q=75",
+        url: "/images/blog/coderzweb-blog3.webp",
         width: 1200,
         height: 630,
         alt: "Contact CODERZWEB - Krishnagiri Office",
@@ -49,11 +49,46 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Contact CODERZWEB | Krishnagiri Office",
+    title: "Contact CODERZWEB | Web & Marketing Agency Krishnagiri",
     description:
-      "Connect with CODERZWEB for website development, e-commerce stores, and Meta Ads campaigns. Phone: +91 80727 70837.",
-    images: ["/_next/image/?url=%2Fimages%2Fblog%2Fcoderzweb-blog3.webp&w=1200&q=75"],
+      "Connect with CODERZWEB for website development, e-commerce, SEO, and Meta Ads. Phone: +91 80727 70837.",
+    images: ["/images/blog/coderzweb-blog3.webp"],
   },
+};
+
+const contactPageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://coderzweb.in/contact/#webpage",
+      url: "https://coderzweb.in/contact/",
+      name: "Contact CODERZWEB",
+      description:
+        "Contact CODERZWEB in Rajaji Nagar, Krishnagiri for website development, SEO, and performance marketing.",
+      isPartOf: { "@id": "https://coderzweb.in/#website" },
+      about: { "@id": "https://coderzweb.in/#localbusiness" },
+      breadcrumb: { "@id": "https://coderzweb.in/contact/#breadcrumb" },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://coderzweb.in/contact/#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://coderzweb.in/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Contact",
+          item: "https://coderzweb.in/contact/",
+        },
+      ],
+    },
+  ],
 };
 
 const ContactPage = () => {
@@ -65,6 +100,10 @@ const ContactPage = () => {
       />
 
       <Contact />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }}
+      />
     </>
   );
 };

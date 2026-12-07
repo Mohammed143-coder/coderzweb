@@ -1,44 +1,39 @@
-import dynamic from "next/dynamic";
-import Hero from "@/components/Hero";
-import AboutSectionOne from "@/components/About/AboutSectionOne";
-import Features from "@/components/Features";
+import HomeSections from "@/components/home";
+import FaqSchema from "@/components/FaqSchema";
 import { Metadata } from "next";
 
-// Lazy-load below-fold components for performance
-const LiquidEther = dynamic(() => import("@/components/LiquidEther"), {
-  ssr: false,
-  loading: () => (
-    <div className="h-[400px] w-full bg-gradient-to-br from-[#5227FF]/20 via-[#FF9FFC]/10 to-[#B19EEF]/20 animate-pulse" />
-  ),
-});
-const LogoLoop = dynamic(() => import("@/components/LogoLoop"), { ssr: false });
-const Video = dynamic(() => import("@/components/Video"), { ssr: false });
-const AboutSectionTwo = dynamic(() => import("@/components/About/AboutSectionTwo"));
-const Testimonials = dynamic(() => import("@/components/Testimonials"));
-const Pricing = dynamic(() => import("@/components/Pricing"));
-const Blog = dynamic(() => import("@/components/Blog"));
-const Contact = dynamic(() => import("@/components/Contact"));
-const ModernFAQ = dynamic(() => import("@/components/Common/ModernFAQ"));
-const TechLogos = dynamic(() => import("@/components/TechLogos"), { ssr: false });
-const Portfolio = dynamic(() => import("@/components/Portfolio"));
-
 export const metadata: Metadata = {
-  title: "CODERZWEB | Web Development & Marketing Agency Krishnagiri & Hosur",
+  title: "CODERZWEB | Web Development & Marketing in Krishnagiri",
   description:
-    "Award-winning web development and Best Performance Marketing services in Krishnagiri serving Pan India. We create responsive websites, web apps, Meta ads Google ads & SEO solutions. Get a free consultation today!",
+    "Custom Next.js websites, e-commerce, SEO & Meta Ads in Krishnagiri & Hosur. Fast, conversion-focused digital solutions starting at ₹4,999. Free consult!",
   keywords:
-    "Web development services, Custom website development, Best web development company Krishnagiri, Best Performance Marketing agency, Web design company India, Web application development, E-commerce website development, Responsive web design, Website redesign services, Business website development Krishnagiri, Affordable website development Krishnagiri, React development services, Next.js development India, Web development agency India, Hire web developers, Website maintenance services, SEO-friendly web development, Progressive web apps development, Web developers near me Krishnagiri, Full stack web development, Dynamic web solutions India, Professional website design Krishnagiri Tamil Nadu",
-  authors: [{ name: "CoderzWeb", url: "https://coderzweb.in" }],
+    "Web development services, Custom website development, Best web development company Krishnagiri, Best Performance Marketing agency, Web design company India, Web application development, E-commerce website development, Responsive web design, Business website development Krishnagiri, React development services, Next.js development India, SEO services Krishnagiri, Local SEO, AEO, GEO, SXO",
+  authors: [{ name: "CODERZWEB", url: "https://coderzweb.in" }],
   creator: "Mohammed Junaith",
-  publisher: "CoderzWeb",
+  publisher: "CODERZWEB",
   openGraph: {
     type: "website",
-    locale: "en_US",
-    url: "https://coderzweb.in",
-    siteName: "CODERZWEB | Web Development & Marketing Agency Krishnagiri & Hosur",
-    title: "Expert In Custom Websites & Performance Marketing",
+    locale: "en_IN",
+    url: "https://coderzweb.in/",
+    siteName: "CODERZWEB",
+    title: "CODERZWEB | Web Development & Marketing in Krishnagiri",
     description:
-      "Leading web development company delivering custom websites, web apps, and e-commerce solutions. 500+ projects completed. Fast turnaround. Free consultation. Transform your digital presence today!",
+      "Custom Next.js websites, e-commerce, SEO & Meta Ads in Krishnagiri & Hosur. Fast, conversion-focused digital solutions starting at ₹4,999.",
+    images: [
+      {
+        url: "/images/blog/coderzweb-blog1.webp",
+        width: 1200,
+        height: 630,
+        alt: "CODERZWEB - Web Development & Digital Marketing Agency",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CODERZWEB | Web Development & Marketing in Krishnagiri",
+    description:
+      "Custom Next.js websites, e-commerce, SEO & Meta Ads in Krishnagiri & Hosur starting at ₹4,999.",
+    images: ["/images/blog/coderzweb-blog1.webp"],
   },
   robots: {
     index: true,
@@ -52,15 +47,14 @@ export const metadata: Metadata = {
     },
   },
   category: "technology",
-  metadataBase: new URL("https://coderzweb.in"),
   appleWebApp: {
-    title: "CoderzWeb",
+    title: "CODERZWEB",
     statusBarStyle: "black-translucent",
   },
   alternates: {
-    canonical: "https://coderzweb.in",
+    canonical: "/",
     languages: {
-      "en-US": "https://coderzweb.in",
+      "en-IN": "https://coderzweb.in/",
     },
   },
   formatDetection: {
@@ -70,47 +64,85 @@ export const metadata: Metadata = {
   },
 };
 
+const serviceCatalogSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://coderzweb.in/#services",
+  name: "Web Development, SEO & Digital Marketing Services",
+  provider: {
+    "@id": "https://coderzweb.in/#localbusiness",
+  },
+  areaServed: [
+    { "@type": "City", name: "Krishnagiri" },
+    { "@type": "City", name: "Hosur" },
+    { "@type": "City", name: "Bangalore" },
+    { "@type": "Country", name: "India" },
+  ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "CODERZWEB Service Packages",
+    itemListElement: [
+      {
+        "@type": "Offer",
+        name: "Web Architecture — Essential",
+        price: "13999",
+        priceCurrency: "INR",
+        availability: "https://schema.org/InStock",
+        url: "https://coderzweb.in/#pricing",
+      },
+      {
+        "@type": "Offer",
+        name: "Web Architecture — Recommended",
+        price: "23999",
+        priceCurrency: "INR",
+        availability: "https://schema.org/InStock",
+        url: "https://coderzweb.in/#pricing",
+      },
+      {
+        "@type": "Offer",
+        name: "Web Architecture — E-Commerce",
+        price: "33999",
+        priceCurrency: "INR",
+        availability: "https://schema.org/InStock",
+        url: "https://coderzweb.in/#pricing",
+      },
+      {
+        "@type": "Offer",
+        name: "SEO — Local SEO & Maps Growth",
+        price: "4999",
+        priceCurrency: "INR",
+        availability: "https://schema.org/InStock",
+        url: "https://coderzweb.in/#pricing",
+      },
+      {
+        "@type": "Offer",
+        name: "SEO — Advanced Full-Stack SEO (SEO + AEO + GEO + SXO)",
+        price: "6999",
+        priceCurrency: "INR",
+        availability: "https://schema.org/InStock",
+        url: "https://coderzweb.in/#pricing",
+      },
+      {
+        "@type": "Offer",
+        name: "Official WhatsApp API — Recommended API",
+        price: "1111",
+        priceCurrency: "INR",
+        availability: "https://schema.org/InStock",
+        url: "https://coderzweb.in/#pricing",
+      },
+    ],
+  },
+};
+
 export default function Home() {
   return (
     <>
-      <Hero />
-      <AboutSectionOne />
-
-      {/* Features section with LiquidEther background */}
-      <div className="relative">
-        <div className="absolute inset-0 z-0" aria-hidden="true">
-          <LiquidEther
-            colors={["#5227FF", "#FF9FFC", "#B19EEF"]}
-            mouseForce={30}
-            cursorSize={100}
-            isViscous={false}
-            viscous={30}
-            iterationsViscous={32}
-            iterationsPoisson={32}
-            resolution={0.35}
-            isBounce={true}
-            autoDemo={true}
-            autoSpeed={0.2}
-            autoIntensity={2.2}
-            takeoverDuration={0.2}
-            autoResumeDelay={4000}
-            autoRampDuration={0.6}
-          />
-        </div>
-        <div className="relative z-10">
-          <Features />
-        </div>
-      </div>
-
-      <Video />
-      <AboutSectionTwo />
-      <TechLogos />
-      <Portfolio />
-      <Testimonials />
-      <Pricing />
-      <Blog />
-      <Contact />
-      <ModernFAQ />
+      <HomeSections />
+      <FaqSchema />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceCatalogSchema) }}
+      />
     </>
   );
 }

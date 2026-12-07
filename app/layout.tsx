@@ -2,7 +2,6 @@
 import ClientLayout from "@/components/ClientLayout";
 import Gtag from "@/components/Analytics/gtag";
 import OrganizationSchema from "@/components/StructuredData";
-import FaqSchema from "@/components/FaqSchema";
 import { Poppins } from "next/font/google";
 import "@/styles/index.css";
 import { Metadata } from "next";
@@ -15,9 +14,10 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "CODERZWEB | Web Development & Digital Marketing Agency Krishnagiri & Hosur",
+  metadataBase: new URL("https://coderzweb.in"),
+  title: "CODERZWEB | Web Development & Marketing in Krishnagiri",
   description:
-    "Top-rated web development, e-commerce, and digital marketing agency in Krishnagiri & Hosur. Custom Next.js web architecture, SEO & Meta Ads starting at ₹5,999. Call today for a free consultation!",
+    "Custom Next.js websites, e-commerce, SEO & Meta Ads in Krishnagiri & Hosur. Fast, conversion-focused digital solutions starting at ₹4,999. Free consult!",
   viewport: "width=device-width, initial-scale=1",
   themeColor: "#4A6CF7",
   icons: {
@@ -33,11 +33,9 @@ export default function RootLayout({
   return (
     <html suppressHydrationWarning lang="en" className={poppins.variable}>
       <head>
-        <link rel="canonical" href="https://coderzweb.in/" />
         <meta name="msvalidate.01" content="32C5DEAC9F08EA04B93087634246FECA" />
         <Gtag />
         <OrganizationSchema />
-        <FaqSchema />
       </head>
       <body className={`bg-[#FCFCFC] dark:bg-black ${poppins.className}`}>
         <ClientLayout>{children}</ClientLayout>
