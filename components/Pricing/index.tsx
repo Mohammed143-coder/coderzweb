@@ -167,7 +167,7 @@ const Pricing = () => {
               <OfferList text="3 Promotional Video Editing with Animation " status="active" />
               <OfferList text="3 Targeted Campaign Setup" status="active" />
               <OfferList text="Femal Voiceover Casting (Optional)" status="active" />
-              <OfferList text="Free Meta Ads (3-Days Ad Campaign) for first 3 clients/month for 5 months." status="active" />
+              <OfferList text="FREE 3-Day Meta Ad Campaign! Available for the first 3 clients each month for the next 4 months." status="active" />
               <OfferList text="Free Complete Account Setup (worth Rs.1500)" status="active" />
 
             </PricingBox>
@@ -186,10 +186,10 @@ const Pricing = () => {
 
               <OfferList text="Free Ad Shoot Scripting" status="active" />
               <OfferList text="Female Voiceover Casting" status="active" />
-              <OfferList text="Free Meta Ads (4-Days Ad Campaign) for first 3 clients/month for 7 months." status="active" />
+              <OfferList text="FREE 4-Day Meta Ad Campaign! Available for the first 3 clients each month for the next 7 months." status="active" />
 
               <OfferList text="Free Complete Account Setup (worth Rs.1500)" status="active" />
-              <OfferList text="Free Google Business page creation (worth Rs.2000) (Optional)" status="active" />
+              <OfferList text="Free Google Business page creation (worth Rs.1500) (Optional)" status="active" />
 
             </PricingBox>
             <PricingBox
@@ -208,7 +208,7 @@ const Pricing = () => {
               <OfferList text="Female Voiceover Casting" status="active" />
               <OfferList text="Free Meta Ads (4-Days Ad Campaign)" status="active" />
               <OfferList text="Free Complete Account Setup (worth Rs.1500)" status="active" />
-              <OfferList text="Free Google Business page creation (worth Rs.2000) (Optional)" status="active" />
+              <OfferList text="Free Google Business page creation (worth Rs.1500) (Optional)" status="active" />
             </PricingBox>
           </div>
 

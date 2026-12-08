@@ -6,12 +6,12 @@
 - Unclassified: 6 file(s) not represented in the graph (top: (none) 4, .ico 1, .css 1)
 
 ## Summary
-- 256 nodes · 455 edges · 20 communities (14 shown, 6 thin omitted)
+- 256 nodes · 459 edges · 19 communities (14 shown, 5 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `90bc22f5`
+- Built from commit: `3657a633`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -33,14 +33,13 @@
 - brand.ts
 - declarations.d.ts
 - app/page.tsx
-- ShinyText.tsx
 
 ## God Nodes (most connected - your core abstractions)
 1. `next` - 28 edges
 2. `useScrollReveal()` - 26 edges
 3. `HomeSections()` - 16 edges
-4. `compilerOptions` - 16 edges
-5. `react` - 16 edges
+4. `react` - 16 edges
+5. `compilerOptions` - 16 edges
 6. `react-icons` - 11 edges
 7. `ClientLayout()` - 7 edges
 8. `scripts` - 7 edges
@@ -52,21 +51,21 @@
   app/page.tsx → components/home/index.tsx
 - `AboutSectionTwo()` --calls--> `useScrollReveal()`  [EXTRACTED]
   components/About/AboutSectionTwo.tsx → lib/useScrollReveal.ts
+- `Blog()` --calls--> `useScrollReveal()`  [EXTRACTED]
+  components/Blog/index.tsx → lib/useScrollReveal.ts
 - `ModernFAQ()` --calls--> `useScrollReveal()`  [EXTRACTED]
   components/Common/ModernFAQ.jsx → lib/useScrollReveal.ts
-- `Testimonials()` --calls--> `useScrollReveal()`  [EXTRACTED]
-  components/Testimonials/index.tsx → lib/useScrollReveal.ts
-- `Video()` --calls--> `useScrollReveal()`  [EXTRACTED]
-  components/Video/index.tsx → lib/useScrollReveal.ts
+- `Contact()` --calls--> `useScrollReveal()`  [EXTRACTED]
+  components/Contact/index.tsx → lib/useScrollReveal.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (20 total, 6 thin omitted)
+## Communities (19 total, 5 thin omitted)
 
 ### Community 0 - "home/index.tsx"
-Cohesion: 0.14
-Nodes (22): AboutSectionOne(), AboutSectionTwo(), ModernFAQ(), Hero(), TypeWriter(), AboutSectionTwo, Blog, Contact (+14 more)
+Cohesion: 0.12
+Nodes (23): AboutSectionOne(), AboutSectionTwo(), ModernFAQ(), ShinyTextProps, Hero(), TypeWriter(), AboutSectionTwo, Blog (+15 more)
 
 ### Community 1 - "package.json"
 Cohesion: 0.06
@@ -117,20 +116,20 @@ Cohesion: 0.29
 Nodes (5): defaultColors, LiquidEther(), LiquidEtherProps, LiquidEtherWebGL, SimOptions
 
 ### Community 18 - "app/page.tsx"
-Cohesion: 0.40
+Cohesion: 0.47
 Nodes (4): Home(), metadata, serviceCatalogSchema, FaqSchema()
 
 ## Knowledge Gaps
-- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `next` connect `next` to `home/index.tsx`, `package.json`, `Testimonials/index.tsx`, `layout.tsx`, `Pricing/index.tsx`, `Portfolio/index.tsx`, `app/page.tsx`?**
-  _High betweenness centrality (0.344) - this node is a cross-community bridge._
+  _High betweenness centrality (0.346) - this node is a cross-community bridge._
 - **Should `home/index.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.13725490196078433 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `home/index.tsx` to `package.json`, `LogoLoop.tsx`, `layout.tsx`, `Pricing/index.tsx`, `LiquidEther.tsx`, `ShinyText.tsx`?**
+  _Cohesion score 0.12312312312312312 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `home/index.tsx` to `package.json`, `LogoLoop.tsx`, `layout.tsx`, `Pricing/index.tsx`, `LiquidEther.tsx`?**
   _High betweenness centrality (0.139) - this node is a cross-community bridge._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.05782312925170068 - nodes in this community are weakly interconnected._
