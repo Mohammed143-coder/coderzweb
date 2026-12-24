@@ -61,9 +61,11 @@ export default function ChatBox() {
   }
 
   return (
-    <div className="fixed bottom-16 left-6 z-50">
+    <div className="fixed bottom-5 left-4 z-50 md:bottom-6 md:left-6">
       {/* Floating Button */}
       <button
+        type="button"
+        aria-label={isOpen ? "Close AI chat assistant" : "Open AI chat assistant"}
         onClick={() => setIsOpen(!isOpen)}
         className="flex h-16 w-16 animate-bounce items-center justify-center 
         rounded-full bg-gradient-to-r from-cyan-400 via-purple-500 
@@ -84,9 +86,14 @@ export default function ChatBox() {
             p-3 font-semibold text-white"
           >
             <span>CoderWeb AI Assistant</span>
-            <span>
-              <MdClose className="h-6 w-6" onClick={() => setIsOpen(!isOpen)} />
-            </span>
+            <button
+              type="button"
+              aria-label="Close chat"
+              onClick={() => setIsOpen(false)}
+              className="rounded-lg p-1 transition hover:bg-white/20"
+            >
+              <MdClose className="h-6 w-6" />
+            </button>
           </div>
 
           {/* Messages */}

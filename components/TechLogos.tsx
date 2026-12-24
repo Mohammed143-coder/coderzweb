@@ -26,12 +26,12 @@ export default function TechLogos() {
     const revealRef = useScrollReveal();
 
     return (
-    <section className="relative py-24 md:py-32 overflow-hidden bg-white dark:bg-[#030712] " ref={revealRef}>
+    <section className="relative py-12 md:py-16 overflow-hidden bg-white dark:bg-[#030712] " ref={revealRef}>
       {/* Background Decoration */}
       <div className="absolute inset-0 -z-10 bg-mesh opacity-30 dark:opacity-50 " />
       
       <div className="container relative z-10 mx-auto px-4">
-        <div className="reveal max-w-4xl mx-auto text-center mb-16 md:mb-24">
+        <div className="reveal max-w-4xl mx-auto text-center mb-10 md:mb-12">
           <div className="mb-6 inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary md:text-sm">
             <span className="mr-2 h-2 w-2 animate-pulse rounded-full bg-primary" />
             Our Tech Stack

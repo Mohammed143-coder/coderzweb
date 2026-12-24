@@ -16,7 +16,7 @@ const Hero = () => {
         {/* Cinematic Background */}
         <div className="absolute inset-0 -z-10 bg-mesh opacity-50 dark:opacity-100" />
         <div className="absolute inset-0 -z-10 bg-spotlight opacity-30" />
-        
+
         <div className="container relative" ref={revealRef}>
           <div className="mx-auto max-w-[1000px] text-center">
             {/* Tagline */}
@@ -43,23 +43,21 @@ const Hero = () => {
             </h1>
 
             <p className="reveal mx-auto mb-12 max-w-[700px] text-lg font-medium leading-relaxed text-gray-500 dark:text-gray-400 md:text-xl">
-              We engineer high-performance digital experiences including custom web architecture, SEO dominance, and AI-driven automation.
-            </p>
-
+We engineer custom Next.js websites, digital marketing, AI chatbots, and WhatsApp automation alongside technical SEO in Krishnagiri & Pan India.</p>
             <div className="reveal flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-6 sm:space-y-0">
               <Link
-                href="#contact"
+                href="/#portfolio"
                 className="group relative flex h-14 w-full items-center justify-center overflow-hidden rounded-2xl bg-primary px-8 text-base font-bold text-white transition-all duration-300 hover:scale-105 hover:shadow-[0_0_40px_-10px_rgba(74,108,247,0.5)] sm:w-auto"
               >
-                <span className="relative z-10">Start Your Journey</span>
+                <span className="relative z-10">View Our Works</span>
                 <div className="absolute inset-0 -z-10 bg-gradient-to-r from-transparent via-white/20 to-transparent translate-x-[-100%] transition-transform duration-500 group-hover:translate-x-[100%]" />
               </Link>
-              
+
               <Link
-                href="/#pricing"
+                href="/#services"
                 className="group flex h-14 w-full items-center justify-center rounded-2xl border border-gray-200 bg-white/50 px-8 text-base font-bold text-black backdrop-blur-sm transition-all duration-300 hover:border-primary/50 hover:bg-white dark:border-white/10 dark:text-white dark:hover:bg-white/10 sm:w-auto"
               >
-                View Packages
+                View our services
               </Link>
             </div>
           </div>

@@ -155,7 +155,7 @@ const Footer = () => {
              
           </div>
 
-          <div className="flex flex-col items-center justify-around border-t border-gray-100 py-10 dark:border-white/5 md:flex-row">
+          <div className="flex flex-col items-center justify-around border-t border-gray-100 pt-10 pb-28 dark:border-white/5 md:flex-row md:pb-16">
             <p className="mb-4 text-sm font-medium text-gray-500 dark:text-gray-400 md:mb-0">
               © {new Date().getFullYear()} CoderzWeb. Engineering Digital Excellence.
             </p>

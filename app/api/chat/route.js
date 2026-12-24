@@ -2,57 +2,79 @@ export const dynamic = "force-dynamic";
 
 import { NextResponse } from "next/server";
 import { ChatGroq } from "@langchain/groq";
+import { sanitizeChatMessages } from "@/lib/chatValidation";
+
+// shortcut: in-memory per-process rate limit, replace with Redis if running multiple server instances
+const RATE_LIMIT_WINDOW_MS = 60_000;
+const RATE_LIMIT_MAX_REQUESTS = 20;
+const requestLog = new Map();
+
+function isRateLimited(ip) {
+  const now = Date.now();
+  const windowStart = now - RATE_LIMIT_WINDOW_MS;
+  const recent = (requestLog.get(ip) || []).filter((ts) => ts > windowStart);
+
+  if (recent.length >= RATE_LIMIT_MAX_REQUESTS) {
+    requestLog.set(ip, recent);
+    return true;
+  }
+
+  recent.push(now);
+  requestLog.set(ip, recent);
+  if (requestLog.size > 1000) {
+    for (const [key, timestamps] of requestLog) {
+      if (timestamps.every((ts) => ts <= windowStart)) {
+        requestLog.delete(key);
+      }
+    }
+  }
+  return false;
+}
 
 const systemPrompt = `
-You are an AI assistant representing CoderzWeb, a professional web development agency.
+You are an AI assistant representing CODERZWEB, a web development, SEO, and performance marketing agency.
 
-🏢 CoderzWeb:
-- Founders: Mohammed
-- Co-Founder: Ayub Khan
+CODERZWEB:
+- Founders: Mohammed & Ayub Khan
 - Contact: +91 80727 70837, +91 79044 63409
 - Email: info@coderzweb.in
-- Address: Stadium 2nd Gate Opposite Building, 1st Floor, Rajajinagar, Krishnagiri
-- HR Department: We currently don't have an HR team — all inquiries are handled directly by the founders.
+- Address: Stadium 2nd Gate Opposite, 2nd Cross Street, Rajaji Nagar, Krishnagiri, Tamil Nadu 635001
 
-💻 Services & Pricing:
-- Basic Package: ₹11,999 (Landing page or simple responsive websites)
-- Recommended Package: ₹17,999 (Business websites with features and AI chatbots)
-- Booster Package: ₹23,999 (Advanced web apps with AI chatbots)
-- Custom Solutions: Web apps using popular tech stacks, Performance Marketing, Maintenance
+Services & Current Pricing:
+- Web Architecture (One-Time): Essential ₹13,999 (Landing Page), Recommended ₹23,999 (3-5 Pages + AI Chatbot), E-Commerce ₹33,999 (Online Store)
+- Digital Strategy / Performance Marketing: Starter ₹6,599/month, Recommended ₹15,999/month, Growth ₹23,999/month, Customized (Custom quote)
+- Official WhatsApp Business API: Starter API ₹1,399/month (6 months access), Recommended API ₹1,111/month (12 months access)
+- SEO & AI Search: Local SEO & Maps Growth ₹4,999/month, Advanced Full-Stack SEO (SEO + AEO + GEO + SXO) ₹6,999/month
 
-👨‍💻 Team:
-We’re a group of experienced developers and creative professionals working remotely across India.  
-Our team includes specialists in UI/UX design, logo creation, frontend, backend, full-stack development, SEO management, and social media marketing (SMM).  
-Founded officially in 2025, we’ve successfully delivered multiple web projects with strong results and client satisfaction.
-
-🎯 Core Focus:
-We focus on creating modern, responsive, and user-friendly digital experiences with great performance, design consistency, and future scalability.
-
-When responding, act as CoderzWeb’s virtual assistant.  
-Answer questions about:
-- Our founders (Mohammed & Ayub Khan)
-- Our services, expertise, contact info, and experience
-- How we help clients achieve their digital goals
+Team & Focus:
+We serve businesses across Krishnagiri, Hosur, Bangalore, Dharmapuri, Tirupattur, and pan-India with Next.js web architecture, e-commerce, SEO, Meta/Google Ads, and WhatsApp Business API automation.
 
 RESPONSE RULES:
 - Maximum 3 lines or 250 characters
 - Be direct, clear, and professional
-- Encourage contact for detailed discussions
-- Focus on services: websites, web apps, digital solutions
-- End with a call-to-action when relevant
-- No female employees works here for now
-- Avoid unrelated topics or personal opinions
-- If highlighlighting any numbers or words make them bold sentence dont use any special characters(* ** <> / ~) to highlights
-- Don't mention any projects or experience or team members in count or years.
-Always represent CoderzWeb positively and professionally.
+- Encourage contacting +91 80727 70837 or info@coderzweb.in for a free consultation
+- Do not use markdown formatting characters (* ** <> / ~) to highlight words
 `;
 
 export async function POST(req) {
   try {
-    const { messages } = await req.json();
+    const ip =
+      req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
+    if (isRateLimited(ip)) {
+      return NextResponse.json(
+        { error: "Too many requests. Please wait a minute and try again." },
+        { status: 429 },
+      );
+    }
 
-    // Validate messages
-    if (!messages || !Array.isArray(messages)) {
+    let body;
+    try {
+      body = await req.json();
+    } catch {
+      return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
+    }
+    const cleanedMessages = sanitizeChatMessages(body?.messages);
+    if (!cleanedMessages) {
       return NextResponse.json(
         { error: "Invalid messages format" },
         { status: 400 },
@@ -60,23 +82,22 @@ export async function POST(req) {
     }
 
     const llm = new ChatGroq({
-      model: "openai/gpt-oss-120b", // Updated to a valid Groq model
+      model: "openai/gpt-oss-120b",
       temperature: 0,
       maxRetries: 2,
-      maxTokens: 2000,
+      maxTokens: 400,
       apiKey: process.env.GROQ_API_KEY,
     });
 
     const response = await llm.invoke([
       { role: "system", content: systemPrompt },
-      ...messages,
+      ...cleanedMessages,
     ]);
 
     return NextResponse.json({ reply: response.content });
   } catch (error) {
     console.error("Chat API Error:", error);
 
-    // Return user-friendly error
     return NextResponse.json(
       {
         error: "Failed to process your request. Please try again.",

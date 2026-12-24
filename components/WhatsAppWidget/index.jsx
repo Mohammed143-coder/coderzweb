@@ -50,7 +50,7 @@ const WhatsAppWidget = ({
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${defaultMsg}`;
 
   return (
-    <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end animate-bounce">
+    <div className="fixed bottom-[76px] right-4 z-50 flex flex-col items-end md:bottom-20 md:right-5">
       {/* Interactive Popup Card */}
       {isOpen && (
         <div className="mb-3 sm:mb-4 flex flex-col w-[calc(100vw-2rem)] sm:w-[350px] max-w-[360px] max-h-[calc(100vh-2rem)] sm:max-h-[580px] overflow-hidden rounded-3xl border border-gray-100 bg-white/95 shadow-2xl backdrop-blur-xl transition-all duration-300 dark:border-white/10 dark:bg-[#111322]/95 animate-in fade-in slide-in-from-bottom-4">
@@ -129,7 +129,7 @@ const WhatsAppWidget = ({
         type="button"
         onClick={() => setIsOpen(!isOpen)}
         aria-label="Open WhatsApp chat"
-        className="group relative flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-2xl bg-[#25D366] text-2xl sm:text-3xl text-white shadow-lg shadow-[#25D366]/30 transition-all duration-300 hover:scale-105 hover:bg-[#20ba59] hover:shadow-xl hover:shadow-[#25D366]/50 active:scale-95"
+        className="group relative flex h-14 w-14 sm:h-14 sm:w-16 items-center justify-center rounded-full bg-[#25D366] text-2xl sm:text-3xl text-white shadow-lg shadow-[#25D366]/30 transition-all duration-300 hover:scale-105 hover:bg-[#20ba59] hover:shadow-xl hover:shadow-[#25D366]/50 active:scale-95 "
       >
         {isOpen ? (
           <IoClose className="text-xl sm:text-2xl transition-transform duration-300" />

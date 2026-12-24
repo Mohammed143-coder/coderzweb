@@ -10,12 +10,13 @@
   "8": "next",
   "9": "Portfolio/index.tsx",
   "10": "scripts",
-  "11": "Testimonials/index.tsx",
+  "11": "useScrollReveal",
   "12": "LiquidEther.tsx",
   "13": "next.config.js",
   "14": "TagButton.tsx",
   "15": "tailwind.config.js",
   "16": "brand.ts",
   "17": "declarations.d.ts",
-  "18": "app/page.tsx"
+  "19": "Pricing/index.tsx",
+  "20": "route.js"
 }

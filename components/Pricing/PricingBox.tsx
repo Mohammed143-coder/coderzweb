@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FaWhatsapp } from "react-icons/fa";
+import { parsePricing } from "@/lib/pricing";
 
 const PricingBox = (props: {
   price: string;
@@ -20,17 +20,11 @@ const PricingBox = (props: {
     serviceCategory = "Services",
   } = props;
 
-  const priceMatch = price.match(/^([\d,]+)(?:\s*\/\s*month)?(.*)$/i);
-  const basePrice = priceMatch ? `${priceMatch[1]}${priceMatch[2]}` : price;
-  const markup =
-    serviceCategory === "Official WhatsApp API"
-      ? 300
-      : serviceCategory === "SEO"
-        ? 2000
-        : 5000;
-  const actualPrice = priceMatch
-    ? `${(Number(priceMatch[1].replace(/,/g, "")) + markup).toLocaleString("en-IN")}${priceMatch[2]}`
-    : null;
+  const { basePrice, actualPrice, isNumeric } = parsePricing(
+    price,
+    serviceCategory,
+    packageName,
+  );
 
   const whatsappMessage = `Hi CoderzWeb Team! I would like to unlock a 5% discount on the *${serviceCategory} - ${packageName} Package* (₹${price}).\n\n Coupon Code: *${discountCode}*\n\nPlease share more details and help me get started! `;
 
@@ -75,7 +69,7 @@ const PricingBox = (props: {
               <span className="text-3xl lg:text-5xl font-bold tracking-tighter text-black dark:text-white">
                 {basePrice}
               </span>
-              {priceMatch && serviceCategory !== "Web Architecture" && (
+              {isNumeric && serviceCategory !== "Web Architecture" && (
                 <span className="ml-1 text-sm md:text-base font-semibold text-gray-500 dark:text-gray-400">
                   / month
                 </span>

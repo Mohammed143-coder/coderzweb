@@ -10,23 +10,20 @@ const LiquidEther = dynamic(() => import("@/components/LiquidEther"), {
     <div className="h-[400px] w-full bg-gradient-to-br from-[#5227FF]/20 via-[#FF9FFC]/10 to-[#B19EEF]/20 animate-pulse" />
   ),
 });
-const Video = dynamic(() => import("@/components/Video"), { ssr: false });
-const AboutSectionTwo = dynamic(() => import("@/components/About/AboutSectionTwo"));
-const Testimonials = dynamic(() => import("@/components/Testimonials"));
-const Pricing = dynamic(() => import("@/components/Pricing"));
-const Blog = dynamic(() => import("@/components/Blog"));
-const Contact = dynamic(() => import("@/components/Contact"));
-const ModernFAQ = dynamic(() => import("@/components/Common/ModernFAQ"));
 const TechLogos = dynamic(() => import("@/components/TechLogos"), { ssr: false });
 const Portfolio = dynamic(() => import("@/components/Portfolio"));
+const Testimonials = dynamic(() => import("@/components/Testimonials"));
+const Pricing = dynamic(() => import("@/components/Pricing"));
+const ModernFAQ = dynamic(() => import("@/components/Common/ModernFAQ"));
+const Contact = dynamic(() => import("@/components/Contact"));
+const Blog = dynamic(() => import("@/components/Blog"));
 
 const HomeSections = () => {
   return (
     <>
       <Hero />
-      <AboutSectionOne />
 
-      {/* Features section with LiquidEther background */}
+      {/* Services with LiquidEther background */}
       <div className="relative">
         <div className="absolute inset-0 z-0" aria-hidden="true">
           <LiquidEther
@@ -52,15 +49,14 @@ const HomeSections = () => {
         </div>
       </div>
 
-      <Video />
-      <AboutSectionTwo />
       <TechLogos />
+      <AboutSectionOne />
       <Portfolio />
       <Testimonials />
       <Pricing />
-      <Blog />
-      <Contact />
       <ModernFAQ />
+      <Contact />
+      <Blog />
     </>
   );
 };

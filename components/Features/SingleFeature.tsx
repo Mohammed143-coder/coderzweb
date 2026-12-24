@@ -15,9 +15,9 @@ const getTags = (title: string) => {
   if (
     value.includes("web") ||
     value.includes("website") ||
-    value.includes("development")
+    value.includes("e-commerce")
   ) {
-    return ["Strategy", "UI/UX", "Development", "SEO"];
+    return ["Strategy", "Optimized UI/UX", "Modern Tech Stack", "On-Page SEO"];
   }
 
   if (
@@ -25,7 +25,7 @@ const getTags = (title: string) => {
     value.includes("performance") ||
     value.includes("ads")
   ) {
-    return ["Google Ads", "Meta Ads", , "Analytics"];
+    return ["Strategically Designed Ads","Qualified Lead gen" ,"Brand Awarness", "Analytics"];
   }
 
   if (value.includes("seo") || value.includes("growth")) {
@@ -36,7 +36,7 @@ const getTags = (title: string) => {
     return ["AI Agents", "Automation", "CRM", "Workflows"];
   }
 
-  return ["Strategy", "Design", "Technology", "Growth"];
+  return ["Strategy", "Design", "Growth"];
 };
 
 const SingleFeature = ({

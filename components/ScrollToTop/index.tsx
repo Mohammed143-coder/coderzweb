@@ -28,7 +28,7 @@ export default function ScrollToTop() {
   }, []);
 
   return (
-    <div className="fixed bottom-8 right-8 z-[99]">
+    <div className="fixed bottom-5 right-5 z-40 md:bottom-6 md:right-7">
       {isVisible && (
         <div
           onClick={scrollToTop}
