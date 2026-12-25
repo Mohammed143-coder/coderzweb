@@ -1,17 +1,17 @@
 # Graph Report - coderzweb-startup  (2026-12-25)
 
 ## Corpus Check
-- 70 files · ~38,379 words
+- 70 files · ~38,761 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6 file(s) not represented in the graph (top: (none) 4, .ico 1, .css 1)
 
 ## Summary
-- 265 nodes · 472 edges · 20 communities (15 shown, 5 thin omitted)
+- 265 nodes · 475 edges · 20 communities (15 shown, 5 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `39c0b761`
+- Built from commit: `832f07c2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -20,9 +20,9 @@
 - package.json
 - LogoLoop.tsx
 - Testimonials/index.tsx
-- react
-- compilerOptions
 - layout.tsx
+- compilerOptions
+- Footer/index.tsx
 - Features/index.tsx
 - next
 - Portfolio/index.tsx
@@ -40,24 +40,24 @@
 2. `useScrollReveal()` - 24 edges
 3. `react` - 18 edges
 4. `compilerOptions` - 16 edges
-5. `HomeSections()` - 14 edges
+5. `HomeSections()` - 13 edges
 6. `react-icons` - 10 edges
 7. `scripts` - 8 edges
-8. `useExclusiveOverlay()` - 7 edges
-9. `ClientLayout()` - 7 edges
+8. `ClientLayout()` - 7 edges
+9. `useExclusiveOverlay()` - 7 edges
 10. `LogoLoop` - 6 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `WhatsAppWidget()` --calls--> `useExclusiveOverlay()`  [EXTRACTED]
-  components/WhatsAppWidget/index.jsx → lib/useExclusiveOverlay.ts
+- `AboutSectionOne()` --calls--> `useScrollReveal()`  [EXTRACTED]
+  components/About/AboutSectionOne.tsx → lib/useScrollReveal.ts
 - `AboutSectionTwo()` --calls--> `useScrollReveal()`  [EXTRACTED]
   components/About/AboutSectionTwo.tsx → lib/useScrollReveal.ts
-- `ModernFAQ()` --calls--> `useScrollReveal()`  [EXTRACTED]
-  components/Common/ModernFAQ.jsx → lib/useScrollReveal.ts
-- `Pricing()` --calls--> `useScrollReveal()`  [EXTRACTED]
-  components/Pricing/index.tsx → lib/useScrollReveal.ts
 - `Blog()` --calls--> `useScrollReveal()`  [EXTRACTED]
   components/Blog/index.tsx → lib/useScrollReveal.ts
+- `ModernFAQ()` --calls--> `useScrollReveal()`  [EXTRACTED]
+  components/Common/ModernFAQ.jsx → lib/useScrollReveal.ts
+- `Contact()` --calls--> `useScrollReveal()`  [EXTRACTED]
+  components/Contact/index.tsx → lib/useScrollReveal.ts
 
 ## Import Cycles
 - None detected.
@@ -65,36 +65,36 @@
 ## Communities (20 total, 5 thin omitted)
 
 ### Community 0 - "home/index.tsx"
-Cohesion: 0.17
-Nodes (16): Home(), metadata, serviceCatalogSchema, FaqSchema(), Hero(), TypeWriter(), DeferredLiquidEther(), LiquidEther (+8 more)
+Cohesion: 0.15
+Nodes (17): Home(), metadata, serviceCatalogSchema, AboutSectionOne(), CAPABILITIES, PROOF_POINTS, FaqSchema(), Features() (+9 more)
 
 ### Community 1 - "package.json"
-Cohesion: 0.06
-Nodes (40): dependencies, encoding@^0.1.14, eslint@8.33.0, eslint-config-next@13.1.6, @langchain/core@^0.3.78, next@^13.5.6, next-themes@^0.2.1, react@^18.2.0 (+32 more)
+Cohesion: 0.07
+Nodes (38): dependencies, encoding@^0.1.14, eslint@8.33.0, eslint-config-next@13.1.6, @langchain/core@^0.3.78, next@^13.5.6, react@^18.2.0, react-dom@^18.2.0 (+30 more)
 
 ### Community 2 - "LogoLoop.tsx"
 Cohesion: 0.31
 Nodes (9): ANIMATION_CONFIG, cx(), LogoItem, LogoLoop, LogoLoopProps, toCssLength(), useAnimationLoop(), useImageLoader() (+1 more)
 
 ### Community 3 - "Testimonials/index.tsx"
-Cohesion: 0.30
-Nodes (6): getBlogData(), Blog(), SingleBlog(), getImagePath(), Author, Blog
+Cohesion: 0.27
+Nodes (7): getBlogData(), Blog(), SingleBlog(), Blog, getImagePath(), Author, Blog
 
-### Community 4 - "react"
-Cohesion: 0.13
-Nodes (15): Providers(), ChatBox(), ClientLayout(), ShinyTextProps, ChatBox, Footer(), WhatsApp, Header() (+7 more)
+### Community 4 - "layout.tsx"
+Cohesion: 0.12
+Nodes (14): metadata, poppins, RootLayout(), Providers(), Gtag(), ClientLayout(), Header(), menuData (+6 more)
 
 ### Community 5 - "compilerOptions"
 Cohesion: 0.11
 Nodes (18): compilerOptions, allowJs, esModuleInterop, forceConsistentCasingInFileNames, incremental, isolatedModules, jsx, lib (+10 more)
 
-### Community 6 - "layout.tsx"
+### Community 6 - "Footer/index.tsx"
 Cohesion: 0.33
-Nodes (5): metadata, poppins, RootLayout(), Gtag(), OrganizationSchema()
+Nodes (7): ChatBox(), ChatBox, Footer(), WhatsApp, WhatsAppWidget(), useExclusiveOverlay(), react-icons
 
 ### Community 7 - "Features/index.tsx"
-Cohesion: 0.29
-Nodes (8): featuresData, Features(), getTags(), Props, SingleFeature(), lucide-react@^0.553.0, lucide-react, Feature
+Cohesion: 0.31
+Nodes (7): featuresData, getTags(), Props, SingleFeature(), lucide-react@^0.553.0, lucide-react, Feature
 
 ### Community 8 - "next"
 Cohesion: 0.12
@@ -109,12 +109,12 @@ Cohesion: 0.25
 Nodes (8): scripts, build, dev, lint, lint:fix, postinstall, start, test
 
 ### Community 11 - "useScrollReveal"
-Cohesion: 0.15
-Nodes (15): AboutSectionOne(), CAPABILITIES, PROOF_POINTS, AboutSectionTwo(), ModernFAQ(), SectionTitle(), LogoLoop, techLogos (+7 more)
+Cohesion: 0.14
+Nodes (14): AboutSectionTwo(), ModernFAQ(), SectionTitle(), ShinyTextProps, LogoLoop, techLogos, TechLogos(), getTestimonialData() (+6 more)
 
 ### Community 12 - "LiquidEther.tsx"
-Cohesion: 0.22
-Nodes (7): defaultColors, LiquidEther(), LiquidEtherProps, LiquidEtherWebGL, SimOptions, three@^0.180.0, three
+Cohesion: 0.20
+Nodes (9): DeferredLiquidEther(), LiquidEther, defaultColors, LiquidEther(), LiquidEtherProps, LiquidEtherWebGL, SimOptions, three@^0.180.0 (+1 more)
 
 ### Community 18 - "Pricing/index.tsx"
 Cohesion: 0.39
@@ -130,14 +130,14 @@ Nodes (8): dynamic, isRateLimited(), POST(), requestLog, ALLOWED_ROLES, sanitize
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `next` connect `next` to `home/index.tsx`, `package.json`, `Testimonials/index.tsx`, `react`, `layout.tsx`, `Portfolio/index.tsx`, `useScrollReveal`, `Pricing/index.tsx`, `route.js`?**
-  _High betweenness centrality (0.372) - this node is a cross-community bridge._
+- **Why does `next` connect `next` to `home/index.tsx`, `package.json`, `Testimonials/index.tsx`, `layout.tsx`, `Footer/index.tsx`, `Portfolio/index.tsx`, `useScrollReveal`, `LiquidEther.tsx`, `Pricing/index.tsx`, `route.js`?**
+  _High betweenness centrality (0.375) - this node is a cross-community bridge._
 - **Should `package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.06060606060606061 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `react` to `home/index.tsx`, `package.json`, `LogoLoop.tsx`, `useScrollReveal`, `LiquidEther.tsx`, `Pricing/index.tsx`?**
+  _Cohesion score 0.07152496626180836 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `useScrollReveal` to `home/index.tsx`, `package.json`, `LogoLoop.tsx`, `layout.tsx`, `Footer/index.tsx`, `LiquidEther.tsx`, `Pricing/index.tsx`?**
   _High betweenness centrality (0.144) - this node is a cross-community bridge._
-- **Should `react` be split into smaller, more focused modules?**
-  _Cohesion score 0.12873563218390804 - nodes in this community are weakly interconnected._
+- **Should `layout.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.11965811965811966 - nodes in this community are weakly interconnected._
 - **Why does `scripts` connect `scripts` to `package.json`?**
   _High betweenness centrality (0.046) - this node is a cross-community bridge._
 - **Should `compilerOptions` be split into smaller, more focused modules?**

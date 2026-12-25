@@ -123,7 +123,7 @@ export default function ChatBox() {
             <input
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              className="flex-grow rounded-lg border px-3 py-2 text-sm focus:outline-none dark:placeholder-gray-50"
+              className="min-w-0 flex-1 rounded-lg border px-3 py-2 text-sm focus:outline-none dark:placeholder-gray-50"
               placeholder="Ask me..."
               aria-label="Type your message"
               disabled={isLoading}
@@ -131,7 +131,7 @@ export default function ChatBox() {
             <button
               type="submit"
               disabled={isLoading}
-              className="ml-2 rounded-lg bg-gradient-to-r from-cyan-400 via-purple-500 
+              className="ml-2 shrink-0 rounded-lg bg-gradient-to-r from-cyan-400 via-purple-500 
               to-pink-500 px-4 py-2 font-semibold text-white
               disabled:cursor-not-allowed disabled:opacity-50"
             >

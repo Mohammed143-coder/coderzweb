@@ -120,15 +120,15 @@
     "semantic_hash": ""
   },
   "components/FaqSchema/index.tsx": {
-    "mtime": 1796629712.6356702,
-    "seen": 1796629779.869364,
-    "ast_hash": "def9522c02ff8f9cd73f57125c257314",
+    "mtime": 1798215694.2864535,
+    "seen": 1798221271.093659,
+    "ast_hash": "961f20483a9c498abfef8096113d8486",
     "semantic_hash": ""
   },
   "components/Footer/index.tsx": {
-    "mtime": 1798125458.267968,
-    "seen": 1798126792.359304,
-    "ast_hash": "86633b4adf98c7a402354137659bbbdf",
+    "mtime": 1798219830.7668583,
+    "seen": 1798221271.093663,
+    "ast_hash": "dde529e972a9fc5be14b9887423c0414",
     "semantic_hash": ""
   },
   "components/StructuredData/index.tsx": {
@@ -174,27 +174,27 @@
     "semantic_hash": ""
   },
   "components/ChatBot/index.jsx": {
-    "mtime": 1798214694.4500458,
-    "seen": 1798214706.953838,
-    "ast_hash": "55ed034e6070a86a0c4f4bcbce42bf95",
+    "mtime": 1798215103.4724672,
+    "seen": 1798221271.0936499,
+    "ast_hash": "0133ceb6946cf628ef44b8c46174d65f",
     "semantic_hash": ""
   },
   "components/Features/index.tsx": {
-    "mtime": 1791040562.753892,
-    "seen": 1796627123.650789,
-    "ast_hash": "a2c49b9fcec7686d68e61030863c293e",
+    "mtime": 1798220752.912879,
+    "seen": 1798221271.093662,
+    "ast_hash": "3c83a3024e7adbb8f476f4614fa69a39",
     "semantic_hash": ""
   },
   "components/Features/SingleFeature.tsx": {
-    "mtime": 1798116069.8748589,
-    "seen": 1798116914.352045,
-    "ast_hash": "06bef321dd1894228b5f64f6b7c074a2",
+    "mtime": 1798220752.9333756,
+    "seen": 1798221271.0936599,
+    "ast_hash": "422afb4bcb5078f654191e552f139d7d",
     "semantic_hash": ""
   },
   "components/Features/featuresData.tsx": {
-    "mtime": 1791040884.617911,
-    "seen": 1796627123.650788,
-    "ast_hash": "da559359e74cdd4ae6b204de5d7b14e6",
+    "mtime": 1798221076.4635928,
+    "seen": 1798221271.0936608,
+    "ast_hash": "88f1df266bb5e6f8c234c3b2aa82a82b",
     "semantic_hash": ""
   },
   "components/About/AboutSectionOne.tsx": {
@@ -252,9 +252,9 @@
     "semantic_hash": ""
   },
   "components/Common/ModernFAQ.jsx": {
-    "mtime": 1793520058.5727704,
-    "seen": 1796627123.65078,
-    "ast_hash": "2dafd4ae113245b104963248b385b0b9",
+    "mtime": 1798216062.8727412,
+    "seen": 1798221271.093653,
+    "ast_hash": "afd4c6f8fbd5d03ad8d8eb01605f853c",
     "semantic_hash": ""
   },
   "components/Common/SectionTitle.tsx": {
@@ -276,9 +276,9 @@
     "semantic_hash": ""
   },
   "components/Portfolio/portfolioData.tsx": {
-    "mtime": 1798116548.3817232,
-    "seen": 1798116914.352057,
-    "ast_hash": "f66d832ed928862795e4745ee28e2cc9",
+    "mtime": 1798220220.7111807,
+    "seen": 1798221271.093672,
+    "ast_hash": "868bd47812841b2806d76a847272b6ec",
     "semantic_hash": ""
   },
   "components/WhatsAppWidget/index.jsx": {
@@ -636,9 +636,9 @@
     "semantic_hash": ""
   },
   "components/home/index.tsx": {
-    "mtime": 1798213926.0399184,
-    "seen": 1798213953.4076731,
-    "ast_hash": "e6ab81f1ca686c68734cfb33bdf6b1e1",
+    "mtime": 1798220414.6642194,
+    "seen": 1798221271.0936818,
+    "ast_hash": "98869bb1b217c2163f7f9a5bf600e927",
     "semantic_hash": ""
   },
   "lib/chatValidation.js": {
