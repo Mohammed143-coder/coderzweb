@@ -7,59 +7,55 @@ const TypeWriter = ({
   deletingSpeed = 50,
   pauseDuration = 2000,
 }) => {
-  const [text, setText] = useState("");
+  const initialSentence = sentences[0] || "";
+  const [text, setText] = useState(initialSentence);
   const [isDeleting, setIsDeleting] = useState(false);
   const [sentenceIndex, setSentenceIndex] = useState(0);
-  const [charIndex, setCharIndex] = useState(0);
-
-  const [mounted, setMounted] = useState(false);
+  const [charIndex, setCharIndex] = useState(initialSentence.length);
+  const [started, setStarted] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
-  }, []);
+    const startTimer = setTimeout(() => {
+      setStarted(true);
+      setIsDeleting(true);
+    }, pauseDuration);
+    return () => clearTimeout(startTimer);
+  }, [pauseDuration]);
 
   const typeEffect = useCallback(() => {
-    if (!mounted) return;
+    if (!started) return;
     const currentSentence = sentences[sentenceIndex];
 
     if (isDeleting) {
-      // Deleting text
       setText(currentSentence.substring(0, charIndex - 1));
       setCharIndex(charIndex - 1);
 
       if (charIndex === 0) {
-        // Finished deleting, move to next sentence
         setIsDeleting(false);
         setSentenceIndex((sentenceIndex + 1) % sentences.length);
       }
     } else {
-      // Typing text
       setText(currentSentence.substring(0, charIndex + 1));
       setCharIndex(charIndex + 1);
 
       if (charIndex === currentSentence.length) {
-        // Finished typing, pause then start deleting
         setTimeout(() => setIsDeleting(true), pauseDuration);
       }
     }
-  }, [charIndex, isDeleting, sentenceIndex, sentences, pauseDuration, mounted]);
+  }, [charIndex, isDeleting, sentenceIndex, sentences, pauseDuration, started]);
 
   useEffect(() => {
-    if (!mounted) return;
+    if (!started) return;
     const timer = setTimeout(
       typeEffect,
       isDeleting ? deletingSpeed : typingSpeed,
     );
     return () => clearTimeout(timer);
-  }, [typeEffect, isDeleting, deletingSpeed, typingSpeed, mounted]);
-
-  if (!mounted)
-    return <span className="inline-block min-h-[1.5em]">&nbsp;</span>;
+  }, [typeEffect, isDeleting, deletingSpeed, typingSpeed, started]);
 
   return (
-    <span className="inline-block">
-      <span className="text-xl md:text-3xl text-[#A2B2FB]">{text}</span>
-      {/* <span className="ml-0.5 inline-block w-1 h-6 bg-gray-500 animate-blink align-middle"></span> */}
+    <span className="inline-block min-h-[1.5em]">
+      <span className="text-xl md:text-3xl text-[#A2B2FB]">{text || "\u00A0"}</span>
     </span>
   );
 };

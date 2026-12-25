@@ -1,74 +1,90 @@
 const FaqSchema = () => {
   const schema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "How much does it cost to build a website with CODERZWEB?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Professional website development starts at ₹13,999 for our Essential business package, which includes responsive Next.js landing page architecture, SSL security, and core SEO. Our Advanced animation and AI-enabled tier is ₹23,999, while custom e-commerce stores with payment gateway integrations start at ₹33,999.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "In which locations does CODERZWEB provide web design and marketing services?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Our physical office is located in Rajaji Nagar, Krishnagiri, and we provide on-site and remote web development across Krishnagiri, Hosur, Bangalore, Dharmapuri, Tirupattur, Bargur, Shoolagiri, and pan-India. We offer seamless collaboration with direct WhatsApp and phone support.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can CODERZWEB build custom web apps for startups and businesses in Bangalore and Hosur?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. We specialize in engineering modern Next.js web applications, dynamic product catalogs for Hosur manufacturing/SIPCOT firms, and high-performance digital platforms for Bangalore startups and D2C brands—delivering metro-grade code at up to 30% lower costs than central metro agencies.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How long does it take to design, develop, and launch a business website?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "A standard 3 to 5-page business website takes 6 to 8 business days from initial wireframing to live deployment. Complex e-commerce platforms and custom web applications typically require 15 to 40 business days, including full payment gateway testing, mobile responsiveness, and Google search indexing.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What e-commerce website development solutions do you provide?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "We build fast, secure e-commerce storefronts equipped with Razorpay, UPI, and credit card payment gateways, mobile-first product catalogs, automated inventory syncing, cart recovery features, and direct WhatsApp order notifications to maximize sales conversions.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How does official WhatsApp Business API help grow my local business?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Our WhatsApp API solution enables businesses to send automated instant replies, broadcast updates to thousands of opted-in customers, recover abandoned inquiries, and connect web leads directly into your sales CRM—accelerating lead-to-customer conversion rates.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do your website packages include hosting, domain, and post-launch maintenance?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes! Our packages include free .IN domain registration for the 1st year, high-speed cloud hosting setup, SSL security certificates, and 3 to 4 months of free technical maintenance to keep your site updated, secure, and bug-free.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What is the expected ROI of investing in a professionally designed website?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "A fast, modern website acts as an automated 24/7 lead generation engine. CODERZWEB clients typically experience up to 2x more customer inquiries, 50% faster loading speeds, and significantly higher local search rankings on Google within 3 to 6 months of launch.",
-        },
-      },
-    ],
-  };
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What services does CoderzWeb offer as a digital marketing and website development agency in Krishnagiri?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CoderzWeb is a full-service website development and digital marketing agency in Krishnagiri. We provide custom Next.js website development, e-commerce stores, Meta and Google Ads, technical and local SEO (plus AEO and GEO), official WhatsApp Business API automation, AI chatbots, graphic design, and promotional video production."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does website development in Krishnagiri cost with CoderzWeb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Website development with CoderzWeb starts at ₹13,999 for the Essential landing page package with responsive Next.js architecture, SSL security, core SEO, and 3 months of free maintenance. The Recommended 3 to 5-page package with custom animations, a free .IN domain, and AI Chatbot v1 is ₹23,999, and E-Commerce stores start at ₹33,999."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does CoderzWeb help businesses rank higher as an SEO agency in Krishnagiri?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As an SEO agency in Krishnagiri, CoderzWeb combines technical SEO, Google Business Profile optimization, local citations, and structured schema markup with AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) so businesses rank in Google Search, Google Maps, and AI-generated answers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What digital marketing and paid ads services does CoderzWeb provide?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CoderzWeb manages ROI-focused Meta Ads, Google Search Ads, PPC campaigns, and remarketing funnels with conversion tracking. We pair targeted ad creatives with high-converting landing pages to generate qualified local, B2B, and D2C leads across Krishnagiri, Hosur, Bangalore, and Dharmapuri."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What e-commerce website development solutions does CoderzWeb build?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CoderzWeb builds mobile-first e-commerce stores using custom React/Next.js and Shopify architectures starting at ₹33,999. Storefronts include Razorpay, UPI, and card payment gateways, automated inventory management, cart recovery, and direct WhatsApp order notifications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do CoderzWeb's official WhatsApp Business API and AI chatbots automate lead generation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CoderzWeb's official WhatsApp Business API and AI chatbot solutions deliver instant 24/7 replies, opted-in broadcast campaigns, automated follow-ups, and direct CRM lead syncing—helping businesses convert website and ad inquiries faster without manual delays."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which locations does CoderzWeb serve for website development and digital marketing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CoderzWeb is headquartered opposite Stadium 2nd Gate in Rajaji Nagar, Krishnagiri, Tamil Nadu. We provide on-site and remote website development, SEO, and digital marketing across Krishnagiri, Hosur (including SIPCOT firms), Bangalore, Dharmapuri, Tirupattur, Bargur, Shoolagiri, and pan-India."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does CoderzWeb take to design and launch a business website or web app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A standard 3 to 5-page business website takes 6 to 8 business days from wireframing to live launch. Custom e-commerce stores and web applications typically take 15 to 40 business days, including payment gateway testing, mobile optimization, and search engine indexing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does CoderzWeb offer creative design and video production for digital campaigns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. CoderzWeb produces high-converting ad creatives, social media posters, motion graphics, brand visuals, and promotional reels and videos tailored to Meta Ads, Google Ads, and local brand campaigns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What post-launch support is included, and how can I start a project with CoderzWeb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every website package includes SSL security, cloud hosting setup, and 3 to 4 months of free technical maintenance, with a free first-year .IN domain included on ₹23,999 and ₹33,999 tiers. To start a project or request a free audit, call or WhatsApp 80727 70837 / 79044 63409, email info@coderzweb.in, or submit the inquiry form on coderzweb.in."
+      }
+    }
+  ]
+};
 
   return (
     <script

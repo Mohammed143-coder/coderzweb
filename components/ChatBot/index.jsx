@@ -2,11 +2,12 @@
 import { useState } from "react";
 import { MdClose } from "react-icons/md";
 import { RiRobot3Line } from "react-icons/ri";
+import { useExclusiveOverlay } from "@/lib/useExclusiveOverlay";
 
 export default function ChatBox() {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useExclusiveOverlay("chatbot");
   const [isLoading, setIsLoading] = useState(false);
 
   async function sendMessage(e) {
@@ -61,7 +62,7 @@ export default function ChatBox() {
   }
 
   return (
-    <div className="fixed bottom-5 left-4 z-50 md:bottom-6 md:left-6">
+    <div className="fixed bottom-5 left-4 z-[60] md:bottom-6 md:left-6">
       {/* Floating Button */}
       <button
         type="button"
@@ -77,15 +78,15 @@ export default function ChatBox() {
       {/* Chat Window */}
       {isOpen && (
         <div
-          className="animate-slide-up -right-auto absolute bottom-20 flex h-96 w-auto flex-col overflow-hidden rounded-2xl 
-          border bg-white shadow-2xl md:-right-80 md:bottom-16 md:h-96 md:w-96"
+          className="animate-slide-up -right-auto absolute bottom-32 flex h-[60vh] w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-2xl 
+          border bg-white shadow-2xl sm:w-96 md:-right-80 md:bottom-16 "
         >
           {/* Header */}
           <div
             className="flex items-center justify-between bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 
             p-3 font-semibold text-white"
           >
-            <span>CoderWeb AI Assistant</span>
+            <span>CoderWeb AI Bot</span>
             <button
               type="button"
               aria-label="Close chat"

@@ -120,36 +120,25 @@ const Features = () => {
 
         </div>
 
-        {/* Services */}
+        {/* Services (Masonry Layout) */}
         <div
           className="
-            grid
-            grid-cols-1
+            columns-1
             gap-5
-            md:grid-cols-2
-            lg:grid-cols-12
+            space-y-5
+            md:columns-2
+            lg:columns-3
             reveal-stagger
           "
         >
 
           {featuresData.map((feature, index) => {
-
-            const large =
-              index === 0 ||
-              index === 3;
+            const large = index % 2 === 0;
 
             return (
               <div
                 key={feature.id}
-                className={`
-                  reveal
-                  h-full
-                  ${
-                    large
-                      ? "md:col-span-2 lg:col-span-7"
-                      : "md:col-span-1 lg:col-span-5"
-                  }
-                `}
+                className="reveal break-inside-avoid"
               >
 
                 <SingleFeature

@@ -35,7 +35,8 @@ const systemPrompt = `
 You are an AI assistant representing CODERZWEB, a web development, SEO, and performance marketing agency.
 
 CODERZWEB:
-- Founders: Mohammed & Ayub Khan
+- Founders: Mohammed Junaith
+- Co-Founder: Ayub Khan
 - Contact: +91 80727 70837, +91 79044 63409
 - Email: info@coderzweb.in
 - Address: Stadium 2nd Gate Opposite, 2nd Cross Street, Rajaji Nagar, Krishnagiri, Tamil Nadu 635001

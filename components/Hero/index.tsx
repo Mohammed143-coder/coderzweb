@@ -1,11 +1,7 @@
-"use client";
 import Link from "next/link";
 import TypeWriter from "./TypeWriter";
-import { useScrollReveal } from "@/lib/useScrollReveal";
 
 const Hero = () => {
-  const revealRef = useScrollReveal();
-
   return (
     <>
       <section
@@ -17,15 +13,15 @@ const Hero = () => {
         <div className="absolute inset-0 -z-10 bg-mesh opacity-50 dark:opacity-100" />
         <div className="absolute inset-0 -z-10 bg-spotlight opacity-30" />
 
-        <div className="container relative" ref={revealRef}>
+        <div className="container relative">
           <div className="mx-auto max-w-[1000px] text-center">
             {/* Tagline */}
-            <div className="reveal mb-6 inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary md:text-sm">
+            <div className="mb-6 inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary md:text-sm">
               <span className="mr-2 h-2 w-2 animate-pulse rounded-full bg-primary" />
               Digital Excellence Redefined
             </div>
 
-            <h1 className="reveal mb-8 text-4xl font-black leading-[1.1] tracking-tight text-black dark:text-white sm:text-5xl md:text-7xl lg:text-8xl">
+            <h1 className="mb-8 text-4xl font-black leading-[1.1] tracking-tight text-black dark:text-white sm:text-5xl md:text-7xl lg:text-8xl">
               Proven Digital <br /> Solutions for Your <br />
               <span className="text-primary text-glow">
                 <TypeWriter
@@ -42,9 +38,9 @@ const Hero = () => {
               </span>
             </h1>
 
-            <p className="reveal mx-auto mb-12 max-w-[700px] text-lg font-medium leading-relaxed text-gray-500 dark:text-gray-400 md:text-xl">
+            <p className="mx-auto mb-12 max-w-[700px] text-lg font-medium leading-relaxed text-gray-500 dark:text-gray-400 md:text-xl">
 We engineer custom Next.js websites, digital marketing, AI chatbots, and WhatsApp automation alongside technical SEO in Krishnagiri & Pan India.</p>
-            <div className="reveal flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-6 sm:space-y-0">
+            <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-6 sm:space-y-0">
               <Link
                 href="/#portfolio"
                 className="group relative flex h-14 w-full items-center justify-center overflow-hidden rounded-2xl bg-primary px-8 text-base font-bold text-white transition-all duration-300 hover:scale-105 hover:shadow-[0_0_40px_-10px_rgba(74,108,247,0.5)] sm:w-auto"

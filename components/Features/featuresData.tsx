@@ -73,7 +73,7 @@ icon: (
       </svg>
     ),
     title: "SEO",
-    paragraph:"Boost your website's visibility and attract more organic traffic with our expert SEO services. We optimize your site for search engines, ensuring higher rankings and increased online presence."
+    paragraph:"Grow local rankings, organic reach, and qualified enquiries across Google Search, Maps, and AI answers with technical SEO, Google Business Profile, and AEO/GEO."
   },
   
   {

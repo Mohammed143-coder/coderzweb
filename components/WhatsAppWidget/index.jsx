@@ -4,12 +4,13 @@ import Link from "next/link";
 import { FaWhatsapp } from "react-icons/fa";
 import { IoClose } from "react-icons/io5";
 import { BsSendFill } from "react-icons/bs";
+import { useExclusiveOverlay } from "@/lib/useExclusiveOverlay";
 
 const WhatsAppWidget = ({
   phoneNumber = "918072770837",
   agentName = "CODERZWEB Support",
 }) => {
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useExclusiveOverlay("whatsapp");
   const [selectedTopic, setSelectedTopic] = useState("");
 
   const quickTopics = [

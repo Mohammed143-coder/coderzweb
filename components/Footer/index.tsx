@@ -22,6 +22,10 @@ const Footer = () => {
       >
         {/* Background Decoration */}
         <div className="absolute inset-0 -z-10 bg-mesh opacity-30" />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(15,23,42,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(15,23,42,0.05)_1px,transparent_1px)] bg-[size:32px_32px] [mask-image:radial-gradient(ellipse_90%_80%_at_50%_50%,#000_50%,transparent_100%)] dark:bg-[linear-gradient(to_right,rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.05)_1px,transparent_1px)]"
+        />
         
         <div className="container">
           <div className="-mx-4 flex flex-wrap">
@@ -79,12 +83,12 @@ const Footer = () => {
                 </h3>
                 <ul className="space-y-4">
                   {[
-                    "Web Architecture",
+                    "Website Development",
                     "Digital Marketing",
-                    "AI Automation",
                     "Performance Marketing",
                     "E-Commerce Solutions",
                     "Video Production",
+                    "AI Chatbots",
                   ].map((service) => (
                     <li key={service}>
                       <Link
@@ -155,13 +159,40 @@ const Footer = () => {
              
           </div>
 
+          {/* Outlined Brand Watermark */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none relative my-2 select-none py-4"
+          >
+            <svg
+              viewBox="0 0 1000 130"
+              className="mx-auto h-auto w-full"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              <text
+                x="50%"
+                y="54%"
+                dominantBaseline="middle"
+                textAnchor="middle"
+                fill="transparent"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                vectorEffect="non-scaling-stroke"
+                className="font-black uppercase tracking-[0.06em] text-gray-900/15 dark:text-white/15"
+                style={{ fontSize: "118px" }}
+              >
+                CODERZWEB
+              </text>
+            </svg>
+          </div>
+
           <div className="flex flex-col items-center justify-around border-t border-gray-100 pt-10 pb-28 dark:border-white/5 md:flex-row md:pb-16">
             <p className="mb-4 text-sm font-medium text-gray-500 dark:text-gray-400 md:mb-0">
               © {new Date().getFullYear()} CoderzWeb. Engineering Digital Excellence.
             </p>
-            <p className="text-sm font-medium text-gray-500 dark:text-gray-400">
+            <Link href="https://coderzweb.in" target="_self" className="text-sm font-medium text-gray-500 dark:text-gray-400">
               Crafted ❤️ By <span className="font-bold text-black dark:text-white">Team CoderzWeb</span>
-            </p>
+            </Link>
           </div>
         </div>
         <div className="absolute right-0 top-14 z-[-1]" aria-hidden="true">
