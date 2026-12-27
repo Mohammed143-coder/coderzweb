@@ -191,7 +191,7 @@ const Footer = () => {
               © {new Date().getFullYear()} CoderzWeb. Engineering Digital Excellence.
             </p>
             <Link href="https://coderzweb.in" target="_self" className="text-sm font-medium text-gray-500 dark:text-gray-400">
-              Crafted ❤️ By <span className="font-bold text-black dark:text-white">Team CoderzWeb</span>
+              Crafted with ❤️ By <span className="font-bold text-black dark:text-white">Team CoderzWeb</span>
             </Link>
           </div>
         </div>
