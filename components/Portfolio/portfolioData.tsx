@@ -88,7 +88,7 @@ export const portfolioData: Portfolio[] = [
     category: "Construction",
     description:
       "Professional construction website showcasing services, projects, and company profile.",
-    link: "https://best-construction.vercel.app",
+    link: "https://best-constructions.junaithdedhai2001.workers.dev/",
     technologies: ["Next.js", "Tailwind CSS", "Forms", "Gsap Animations"],
     isLive: true,
   },
@@ -111,7 +111,7 @@ export const portfolioData: Portfolio[] = [
 
     description:
       "Progressive web app for prayer timings, Islamic calendar, and daily duas.",
-    link: "https://mynamaz.vercel.app/",
+    link: "https://mynamazkri.vercel.app/",
     technologies: ["PWA", "Next.js", "Node mailer", 'External API'],
     isLive: true,
     featured: true,
