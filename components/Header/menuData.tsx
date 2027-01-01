@@ -37,12 +37,12 @@ const menuData: Menu[] = [
     path: "/#contact",
     newTab: false,
   },
-  {
-    id: 7,
-    title: "Blogs",
-    path: "/#blog",
-    newTab: false,
-  },
+  // {
+  //   id: 7,
+  //   title: "Blogs",
+  //   path: "/#blog",
+  //   newTab: false,
+  // },
   // {
   //   id: 4,
   //   title: "Pages",
